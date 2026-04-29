@@ -1,0 +1,1502 @@
+{
+  "sample_0": {
+    "actual_evapotranspiration": 339.0128274,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_1": {
+    "actual_evapotranspiration": 808.9492195,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_2": {
+    "actual_evapotranspiration": 890.9041203,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_3": {
+    "actual_evapotranspiration": 50.28469968,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_4": {
+    "actual_evapotranspiration": 96.45944859,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_5": {
+    "actual_evapotranspiration": 566.9538565,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_6": {
+    "actual_evapotranspiration": 442.1174106,
+    "predicted_evapotranspiration": 556.8049758976998,
+    "model": "AdaBoost"
+  },
+  "sample_7": {
+    "actual_evapotranspiration": 537.5407549,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_8": {
+    "actual_evapotranspiration": 155.1472337,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_9": {
+    "actual_evapotranspiration": 621.2615754,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_10": {
+    "actual_evapotranspiration": 412.3882044,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_11": {
+    "actual_evapotranspiration": 59.7582858,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_12": {
+    "actual_evapotranspiration": 655.8049935,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_13": {
+    "actual_evapotranspiration": 808.3664743,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_14": {
+    "actual_evapotranspiration": 432.5075288,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_15": {
+    "actual_evapotranspiration": 712.8907432,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_16": {
+    "actual_evapotranspiration": 629.5504982,
+    "predicted_evapotranspiration": 465.5634892886667,
+    "model": "AdaBoost"
+  },
+  "sample_17": {
+    "actual_evapotranspiration": 576.9092942,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_18": {
+    "actual_evapotranspiration": 123.4510852,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_19": {
+    "actual_evapotranspiration": 556.5122878,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_20": {
+    "actual_evapotranspiration": 74.78144634,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_21": {
+    "actual_evapotranspiration": 390.3292669,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_22": {
+    "actual_evapotranspiration": 359.2499624,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_23": {
+    "actual_evapotranspiration": 646.6778287,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_24": {
+    "actual_evapotranspiration": 187.6213006,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_25": {
+    "actual_evapotranspiration": 847.8328934,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_26": {
+    "actual_evapotranspiration": 805.2277956,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_27": {
+    "actual_evapotranspiration": 547.7162317,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_28": {
+    "actual_evapotranspiration": 701.8431695,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_29": {
+    "actual_evapotranspiration": 389.6572592,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_30": {
+    "actual_evapotranspiration": 434.5369662,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_31": {
+    "actual_evapotranspiration": 74.73139474,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_32": {
+    "actual_evapotranspiration": 249.0230276,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_33": {
+    "actual_evapotranspiration": 550.419404,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_34": {
+    "actual_evapotranspiration": 255.9898529,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_35": {
+    "actual_evapotranspiration": 155.3170105,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_36": {
+    "actual_evapotranspiration": 306.3218367,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_37": {
+    "actual_evapotranspiration": 614.80566,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_38": {
+    "actual_evapotranspiration": 221.977986,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_39": {
+    "actual_evapotranspiration": 535.1466947,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_40": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_41": {
+    "actual_evapotranspiration": 67.40919131,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_42": {
+    "actual_evapotranspiration": 355.6256375,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_43": {
+    "actual_evapotranspiration": 427.0604716,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_44": {
+    "actual_evapotranspiration": 254.8400797,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_45": {
+    "actual_evapotranspiration": 607.8949808,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_46": {
+    "actual_evapotranspiration": 511.4428143,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_47": {
+    "actual_evapotranspiration": 234.248021,
+    "predicted_evapotranspiration": 232.7385651185185,
+    "model": "AdaBoost"
+  },
+  "sample_48": {
+    "actual_evapotranspiration": 668.028931,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_49": {
+    "actual_evapotranspiration": 24.77106895,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_50": {
+    "actual_evapotranspiration": 695.0162558,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_51": {
+    "actual_evapotranspiration": 31.71347928,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_52": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_53": {
+    "actual_evapotranspiration": 6.515791526,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_54": {
+    "actual_evapotranspiration": 274.76185,
+    "predicted_evapotranspiration": 273.13079885555555,
+    "model": "AdaBoost"
+  },
+  "sample_55": {
+    "actual_evapotranspiration": 651.0798488,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_56": {
+    "actual_evapotranspiration": 659.1849355,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_57": {
+    "actual_evapotranspiration": 87.46339151,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_58": {
+    "actual_evapotranspiration": 281.5806717,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_59": {
+    "actual_evapotranspiration": 383.2088931,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_60": {
+    "actual_evapotranspiration": 82.5012486,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_61": {
+    "actual_evapotranspiration": 84.66715317,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_62": {
+    "actual_evapotranspiration": 769.8012733,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_63": {
+    "actual_evapotranspiration": 582.9967698,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_64": {
+    "actual_evapotranspiration": 59.75925913,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_65": {
+    "actual_evapotranspiration": 180.096971,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_66": {
+    "actual_evapotranspiration": 465.9150584,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_67": {
+    "actual_evapotranspiration": 428.0983441,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_68": {
+    "actual_evapotranspiration": 81.6606246,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_69": {
+    "actual_evapotranspiration": 813.8168523,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_70": {
+    "actual_evapotranspiration": 48.07879282,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_71": {
+    "actual_evapotranspiration": 613.2094098,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_72": {
+    "actual_evapotranspiration": 386.640093,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_73": {
+    "actual_evapotranspiration": 544.6364921,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_74": {
+    "actual_evapotranspiration": 15.79240627,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_75": {
+    "actual_evapotranspiration": 814.7034103,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_76": {
+    "actual_evapotranspiration": 379.9540895,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_77": {
+    "actual_evapotranspiration": 425.4806576,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_78": {
+    "actual_evapotranspiration": 503.355778,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_79": {
+    "actual_evapotranspiration": 264.0760834,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_80": {
+    "actual_evapotranspiration": 125.8157036,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_81": {
+    "actual_evapotranspiration": 218.1510297,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_82": {
+    "actual_evapotranspiration": 398.9484413,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_83": {
+    "actual_evapotranspiration": 575.4721477,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_84": {
+    "actual_evapotranspiration": 810.2869067,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_85": {
+    "actual_evapotranspiration": 272.7899928,
+    "predicted_evapotranspiration": 273.13079885555555,
+    "model": "AdaBoost"
+  },
+  "sample_86": {
+    "actual_evapotranspiration": 35.01489582,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_87": {
+    "actual_evapotranspiration": 448.9384436,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_88": {
+    "actual_evapotranspiration": 586.4212456,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_89": {
+    "actual_evapotranspiration": 265.3798051,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_90": {
+    "actual_evapotranspiration": 271.9137251,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_91": {
+    "actual_evapotranspiration": 354.8425513,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_92": {
+    "actual_evapotranspiration": 842.8996098,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_93": {
+    "actual_evapotranspiration": 831.6404069,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_94": {
+    "actual_evapotranspiration": 209.0449159,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_95": {
+    "actual_evapotranspiration": 753.5585268,
+    "predicted_evapotranspiration": 465.5634892886667,
+    "model": "AdaBoost"
+  },
+  "sample_96": {
+    "actual_evapotranspiration": 777.5640222,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_97": {
+    "actual_evapotranspiration": 131.0730805,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_98": {
+    "actual_evapotranspiration": 37.21067776,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_99": {
+    "actual_evapotranspiration": 766.2231032,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_100": {
+    "actual_evapotranspiration": 592.8308534,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_101": {
+    "actual_evapotranspiration": 74.64976067,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_102": {
+    "actual_evapotranspiration": 328.9452495,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_103": {
+    "actual_evapotranspiration": 480.6891593,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_104": {
+    "actual_evapotranspiration": 577.5922325,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_105": {
+    "actual_evapotranspiration": 583.7997372,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_106": {
+    "actual_evapotranspiration": 297.4709576,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_107": {
+    "actual_evapotranspiration": 301.1298618,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_108": {
+    "actual_evapotranspiration": 15.81522054,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_109": {
+    "actual_evapotranspiration": 475.8271542,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_110": {
+    "actual_evapotranspiration": 605.8978604,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_111": {
+    "actual_evapotranspiration": 738.5810451,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_112": {
+    "actual_evapotranspiration": 762.314627,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_113": {
+    "actual_evapotranspiration": 741.2460166,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_114": {
+    "actual_evapotranspiration": 755.9170974,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_115": {
+    "actual_evapotranspiration": 692.0362604,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_116": {
+    "actual_evapotranspiration": 236.4600363,
+    "predicted_evapotranspiration": 232.7385651185185,
+    "model": "AdaBoost"
+  },
+  "sample_117": {
+    "actual_evapotranspiration": 277.9543082,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_118": {
+    "actual_evapotranspiration": 792.4182057,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_119": {
+    "actual_evapotranspiration": 506.0973788,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_120": {
+    "actual_evapotranspiration": 185.00201,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_121": {
+    "actual_evapotranspiration": 100.7797096,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_122": {
+    "actual_evapotranspiration": 243.9161921,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_123": {
+    "actual_evapotranspiration": 494.6136748,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_124": {
+    "actual_evapotranspiration": 267.754641,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_125": {
+    "actual_evapotranspiration": 796.0455626,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_126": {
+    "actual_evapotranspiration": 845.3159865,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_127": {
+    "actual_evapotranspiration": 280.1773202,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_128": {
+    "actual_evapotranspiration": 378.5710735,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_129": {
+    "actual_evapotranspiration": 370.5500015,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_130": {
+    "actual_evapotranspiration": 59.27577979,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_131": {
+    "actual_evapotranspiration": 65.97480553,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_132": {
+    "actual_evapotranspiration": 767.2769309,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_133": {
+    "actual_evapotranspiration": 861.0507962,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_134": {
+    "actual_evapotranspiration": 189.3148575,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_135": {
+    "actual_evapotranspiration": 615.3540379,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_136": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_137": {
+    "actual_evapotranspiration": 68.27965296,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_138": {
+    "actual_evapotranspiration": 7.700276962,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_139": {
+    "actual_evapotranspiration": 307.1006643,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_140": {
+    "actual_evapotranspiration": 449.1921494,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_141": {
+    "actual_evapotranspiration": 574.8017097,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_142": {
+    "actual_evapotranspiration": 4.787018729,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_143": {
+    "actual_evapotranspiration": 12.4955976,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_144": {
+    "actual_evapotranspiration": 160.2433612,
+    "predicted_evapotranspiration": 383.5851393345149,
+    "model": "AdaBoost"
+  },
+  "sample_145": {
+    "actual_evapotranspiration": 534.7880207,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_146": {
+    "actual_evapotranspiration": 727.0289657,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_147": {
+    "actual_evapotranspiration": 599.67285,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_148": {
+    "actual_evapotranspiration": 313.7411877,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_149": {
+    "actual_evapotranspiration": 645.4072238,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_150": {
+    "actual_evapotranspiration": 840.121326,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_151": {
+    "actual_evapotranspiration": 32.30565379,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_152": {
+    "actual_evapotranspiration": 888.6793221,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_153": {
+    "actual_evapotranspiration": 846.0982768,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_154": {
+    "actual_evapotranspiration": 546.6758977,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_155": {
+    "actual_evapotranspiration": 878.2084267,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_156": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_157": {
+    "actual_evapotranspiration": 262.6669592,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_158": {
+    "actual_evapotranspiration": 696.4748824,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_159": {
+    "actual_evapotranspiration": 807.7480218,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_160": {
+    "actual_evapotranspiration": 631.424994,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_161": {
+    "actual_evapotranspiration": 603.1911302,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_162": {
+    "actual_evapotranspiration": 49.87612163,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_163": {
+    "actual_evapotranspiration": 759.1794581,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_164": {
+    "actual_evapotranspiration": 277.7943327,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_165": {
+    "actual_evapotranspiration": 178.752956,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_166": {
+    "actual_evapotranspiration": 221.7079987,
+    "predicted_evapotranspiration": 232.7385651185185,
+    "model": "AdaBoost"
+  },
+  "sample_167": {
+    "actual_evapotranspiration": 825.2930272,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_168": {
+    "actual_evapotranspiration": 52.96393742,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_169": {
+    "actual_evapotranspiration": 681.7090629,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_170": {
+    "actual_evapotranspiration": 861.957151,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_171": {
+    "actual_evapotranspiration": 643.3419784,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_172": {
+    "actual_evapotranspiration": 534.4437937,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_173": {
+    "actual_evapotranspiration": 314.6952563,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_174": {
+    "actual_evapotranspiration": 495.6082357,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_175": {
+    "actual_evapotranspiration": 223.6391426,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_176": {
+    "actual_evapotranspiration": 317.7474288,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_177": {
+    "actual_evapotranspiration": 618.961087,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_178": {
+    "actual_evapotranspiration": 706.0021484,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_179": {
+    "actual_evapotranspiration": 557.0768637,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_180": {
+    "actual_evapotranspiration": 236.7528445,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_181": {
+    "actual_evapotranspiration": 85.72108736,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_182": {
+    "actual_evapotranspiration": 495.2656895,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_183": {
+    "actual_evapotranspiration": 471.8976097,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_184": {
+    "actual_evapotranspiration": 2.57702345,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_185": {
+    "actual_evapotranspiration": 37.24285596,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_186": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_187": {
+    "actual_evapotranspiration": 531.6784821,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_188": {
+    "actual_evapotranspiration": 147.7611061,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_189": {
+    "actual_evapotranspiration": 194.2541013,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_190": {
+    "actual_evapotranspiration": 121.374254,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_191": {
+    "actual_evapotranspiration": 620.9629832,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_192": {
+    "actual_evapotranspiration": 315.7275611,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_193": {
+    "actual_evapotranspiration": 459.7424532,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_194": {
+    "actual_evapotranspiration": 679.7843122,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_195": {
+    "actual_evapotranspiration": 448.6914873,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_196": {
+    "actual_evapotranspiration": 806.0296974,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_197": {
+    "actual_evapotranspiration": 24.23493382,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_198": {
+    "actual_evapotranspiration": 807.5832362,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_199": {
+    "actual_evapotranspiration": 50.35020224,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_200": {
+    "actual_evapotranspiration": 175.9891042,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_201": {
+    "actual_evapotranspiration": 34.57005817,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_202": {
+    "actual_evapotranspiration": 37.27002792,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_203": {
+    "actual_evapotranspiration": 80.9605346,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_204": {
+    "actual_evapotranspiration": 705.1338734,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_205": {
+    "actual_evapotranspiration": 525.8601889,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_206": {
+    "actual_evapotranspiration": 681.0723269,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_207": {
+    "actual_evapotranspiration": 329.7007252,
+    "predicted_evapotranspiration": 494.8601697226471,
+    "model": "AdaBoost"
+  },
+  "sample_208": {
+    "actual_evapotranspiration": 5.722665838,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_209": {
+    "actual_evapotranspiration": 803.5806292,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_210": {
+    "actual_evapotranspiration": 85.54542828,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_211": {
+    "actual_evapotranspiration": 392.1817936,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_212": {
+    "actual_evapotranspiration": 414.8939179,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_213": {
+    "actual_evapotranspiration": 617.8251094,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_214": {
+    "actual_evapotranspiration": 451.0652616,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_215": {
+    "actual_evapotranspiration": 15.80904849,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_216": {
+    "actual_evapotranspiration": 233.9338012,
+    "predicted_evapotranspiration": 232.7385651185185,
+    "model": "AdaBoost"
+  },
+  "sample_217": {
+    "actual_evapotranspiration": 380.7879756,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_218": {
+    "actual_evapotranspiration": 199.4663086,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_219": {
+    "actual_evapotranspiration": 754.7527991,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_220": {
+    "actual_evapotranspiration": 683.8900366,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_221": {
+    "actual_evapotranspiration": 391.0440809,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_222": {
+    "actual_evapotranspiration": 142.5832707,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_223": {
+    "actual_evapotranspiration": 256.7872956,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_224": {
+    "actual_evapotranspiration": 231.7721925,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_225": {
+    "actual_evapotranspiration": 768.6386555,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_226": {
+    "actual_evapotranspiration": 73.07192406,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_227": {
+    "actual_evapotranspiration": 92.98774708,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_228": {
+    "actual_evapotranspiration": 131.3022234,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_229": {
+    "actual_evapotranspiration": 15.81750992,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_230": {
+    "actual_evapotranspiration": 386.4119881,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_231": {
+    "actual_evapotranspiration": 84.57607654,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_232": {
+    "actual_evapotranspiration": 819.6237596,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_233": {
+    "actual_evapotranspiration": 50.32818373,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_234": {
+    "actual_evapotranspiration": 96.19965789,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_235": {
+    "actual_evapotranspiration": 252.8773492,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_236": {
+    "actual_evapotranspiration": 819.9913673,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_237": {
+    "actual_evapotranspiration": 151.982708,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_238": {
+    "actual_evapotranspiration": 291.8657973,
+    "predicted_evapotranspiration": 383.5851393345149,
+    "model": "AdaBoost"
+  },
+  "sample_239": {
+    "actual_evapotranspiration": 893.6296201,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_240": {
+    "actual_evapotranspiration": 631.9422438,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_241": {
+    "actual_evapotranspiration": 781.6675058,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_242": {
+    "actual_evapotranspiration": 44.01631552,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_243": {
+    "actual_evapotranspiration": 501.8239648,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_244": {
+    "actual_evapotranspiration": 272.4280404,
+    "predicted_evapotranspiration": 273.13079885555555,
+    "model": "AdaBoost"
+  },
+  "sample_245": {
+    "actual_evapotranspiration": 20.66642082,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_246": {
+    "actual_evapotranspiration": 166.5904926,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_247": {
+    "actual_evapotranspiration": 21.67432385,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_248": {
+    "actual_evapotranspiration": 440.5833678,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_249": {
+    "actual_evapotranspiration": 758.4931745,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_250": {
+    "actual_evapotranspiration": 852.7955481,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_251": {
+    "actual_evapotranspiration": 814.9236275,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_252": {
+    "actual_evapotranspiration": 37.21067776,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_253": {
+    "actual_evapotranspiration": 171.1660062,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_254": {
+    "actual_evapotranspiration": 592.1451806,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_255": {
+    "actual_evapotranspiration": 764.5541355,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_256": {
+    "actual_evapotranspiration": 478.9787049,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_257": {
+    "actual_evapotranspiration": 83.49169513,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_258": {
+    "actual_evapotranspiration": 294.3053499,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_259": {
+    "actual_evapotranspiration": 329.1781467,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_260": {
+    "actual_evapotranspiration": 49.54577913,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_261": {
+    "actual_evapotranspiration": 563.4644398,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_262": {
+    "actual_evapotranspiration": 37.25914966,
+    "predicted_evapotranspiration": 24.625166274450702,
+    "model": "AdaBoost"
+  },
+  "sample_263": {
+    "actual_evapotranspiration": 269.3791593,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_264": {
+    "actual_evapotranspiration": 333.5578167,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_265": {
+    "actual_evapotranspiration": 575.4973552,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_266": {
+    "actual_evapotranspiration": 167.9244203,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_267": {
+    "actual_evapotranspiration": 34.33336167,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_268": {
+    "actual_evapotranspiration": 39.34359204,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_269": {
+    "actual_evapotranspiration": 148.7281301,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_270": {
+    "actual_evapotranspiration": 637.9210107,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_271": {
+    "actual_evapotranspiration": 681.8689348,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_272": {
+    "actual_evapotranspiration": 121.9596193,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_273": {
+    "actual_evapotranspiration": 50.19869408,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_274": {
+    "actual_evapotranspiration": 157.4230629,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_275": {
+    "actual_evapotranspiration": 616.959048,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_276": {
+    "actual_evapotranspiration": 595.6680058,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_277": {
+    "actual_evapotranspiration": 379.426512,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_278": {
+    "actual_evapotranspiration": 6.607450446,
+    "predicted_evapotranspiration": 448.3420657775687,
+    "model": "AdaBoost"
+  },
+  "sample_279": {
+    "actual_evapotranspiration": 90.41205541,
+    "predicted_evapotranspiration": 76.61886558799998,
+    "model": "AdaBoost"
+  },
+  "sample_280": {
+    "actual_evapotranspiration": 412.2528761,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_281": {
+    "actual_evapotranspiration": 142.2061969,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_282": {
+    "actual_evapotranspiration": 409.0487497,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_283": {
+    "actual_evapotranspiration": 302.7632391,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_284": {
+    "actual_evapotranspiration": 818.7672136,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_285": {
+    "actual_evapotranspiration": 624.3927473,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_286": {
+    "actual_evapotranspiration": 233.7627963,
+    "predicted_evapotranspiration": 232.7385651185185,
+    "model": "AdaBoost"
+  },
+  "sample_287": {
+    "actual_evapotranspiration": 295.1574274,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_288": {
+    "actual_evapotranspiration": 531.7016885,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_289": {
+    "actual_evapotranspiration": 441.1661373,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_290": {
+    "actual_evapotranspiration": 149.4492452,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_291": {
+    "actual_evapotranspiration": 23.37275067,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_292": {
+    "actual_evapotranspiration": 737.214442,
+    "predicted_evapotranspiration": 447.17932948340035,
+    "model": "AdaBoost"
+  },
+  "sample_293": {
+    "actual_evapotranspiration": 271.1763299,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_294": {
+    "actual_evapotranspiration": 521.0373394,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_295": {
+    "actual_evapotranspiration": 263.1633825,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_296": {
+    "actual_evapotranspiration": 232.997428,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_297": {
+    "actual_evapotranspiration": 256.2852576,
+    "predicted_evapotranspiration": 390.23558256535085,
+    "model": "AdaBoost"
+  },
+  "sample_298": {
+    "actual_evapotranspiration": 523.0318607,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  },
+  "sample_299": {
+    "actual_evapotranspiration": 407.1725877,
+    "predicted_evapotranspiration": 448.13854416779884,
+    "model": "AdaBoost"
+  }
+}

@@ -1,0 +1,5402 @@
+{
+  "sample_0": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 1.0
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.021686296610671e-17
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.9835103077176318e-19
+      }
+    ]
+  },
+  "sample_1": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999998729066
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.2621271164276151e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 5.729907915988419e-13
+      }
+    ]
+  },
+  "sample_2": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999994400088066
+      },
+      {
+        "crop": "maize",
+        "confidence": 5.599412031218824e-07
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.998987142193532e-11
+      }
+    ]
+  },
+  "sample_3": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999998942511146
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.247784769308614e-08
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.307853843777508e-08
+      }
+    ]
+  },
+  "sample_4": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999978
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.0059365537887296e-15
+      },
+      {
+        "crop": "coconut",
+        "confidence": 7.690515508438042e-18
+      }
+    ]
+  },
+  "sample_5": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.3326577925364256e-74
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.251823597836429e-78
+      }
+    ]
+  },
+  "sample_6": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9999962824413019
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.7173666652610173e-06
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.920322484098228e-10
+      }
+    ]
+  },
+  "sample_7": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9962181153496182
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00266092026515278
+      },
+      {
+        "crop": "lentil",
+        "confidence": 0.0008963735488496333
+      }
+    ]
+  },
+  "sample_8": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999998994
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.0064229940788843e-13
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.8869274649994625e-17
+      }
+    ]
+  },
+  "sample_9": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 1.0
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.3525228644955726e-25
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.6001611227724882e-27
+      }
+    ]
+  },
+  "sample_10": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 1.0
+      },
+      {
+        "crop": "rice",
+        "confidence": 8.979558028963262e-18
+      },
+      {
+        "crop": "muskmelon",
+        "confidence": 1.0910318892724074e-18
+      }
+    ]
+  },
+  "sample_11": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999998243863
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.75613794757781e-10
+      },
+      {
+        "crop": "orange",
+        "confidence": 1.8469802347997365e-19
+      }
+    ]
+  },
+  "sample_12": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999999998
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.6227647692409162e-16
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.8796889277179474e-18
+      }
+    ]
+  },
+  "sample_13": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.999998723760059
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.1511705218687343e-06
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.0521851177836343e-07
+      }
+    ]
+  },
+  "sample_14": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9988560047595196
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0006038096056068685
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.00047419102985718975
+      }
+    ]
+  },
+  "sample_15": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 5.767018628160051e-45
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_16": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 1.4732793302282034e-86
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_17": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999961307186408
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.8623979077073096e-06
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.521944024133841e-09
+      }
+    ]
+  },
+  "sample_18": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999977343683
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.2644777480328174e-09
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0625746728319445e-12
+      }
+    ]
+  },
+  "sample_19": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 1.2035492702946714e-43
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_20": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9999965555802636
+      },
+      {
+        "crop": "lentil",
+        "confidence": 2.319588062236744e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.440814305667736e-07
+      }
+    ]
+  },
+  "sample_21": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 5.0314823979699065e-83
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_22": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9989555455781276
+      },
+      {
+        "crop": "lentil",
+        "confidence": 0.001036190180791949
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 8.258286435968998e-06
+      }
+    ]
+  },
+  "sample_23": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9997900004575143
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00020999954248572466
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.087060514312248e-18
+      }
+    ]
+  },
+  "sample_24": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 7.697860537849751e-72
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_25": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9999075614255414
+      },
+      {
+        "crop": "rice",
+        "confidence": 9.240516333780421e-05
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.334522284400899e-08
+      }
+    ]
+  },
+  "sample_26": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9989229226751835
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0010760420175190029
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.0340119581384767e-06
+      }
+    ]
+  },
+  "sample_27": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 1.0
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.6457678225557538e-17
+      },
+      {
+        "crop": "muskmelon",
+        "confidence": 2.5401851181282124e-19
+      }
+    ]
+  },
+  "sample_28": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9949621092004919
+      },
+      {
+        "crop": "jute",
+        "confidence": 0.005037890527191698
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.723166350259718e-10
+      }
+    ]
+  },
+  "sample_29": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999999130624
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.485809963428455e-11
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.207961110294726e-11
+      }
+    ]
+  },
+  "sample_30": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999986868409922
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.3129631526727207e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.7518111932521225e-10
+      }
+    ]
+  },
+  "sample_31": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9976304638842467
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.0023684360896438486
+      },
+      {
+        "crop": "coconut",
+        "confidence": 5.520049290159637e-07
+      }
+    ]
+  },
+  "sample_32": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999169846
+      },
+      {
+        "crop": "rice",
+        "confidence": 8.146905941769551e-11
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.5464181379918014e-12
+      }
+    ]
+  },
+  "sample_33": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.999999566278348
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.337216454527831e-07
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.608791970475825e-15
+      }
+    ]
+  },
+  "sample_34": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9999999976215195
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.3629160236885581e-09
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0155518815650137e-09
+      }
+    ]
+  },
+  "sample_35": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.998256930438507
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.001633250044059842
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0001053837515557339
+      }
+    ]
+  },
+  "sample_36": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 2.1755770734044644e-21
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_37": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 3.288231274861037e-38
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_38": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9995164939478557
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00041761087659956595
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.537234251525717e-05
+      }
+    ]
+  },
+  "sample_39": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9995182941517482
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.0004817041505435776
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.6977081472314887e-09
+      }
+    ]
+  },
+  "sample_40": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999979923
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.0076214106939556e-12
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.2638504994108914e-18
+      }
+    ]
+  },
+  "sample_41": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "banana",
+        "confidence": 2.9719655648808228e-27
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.6688330746453387e-34
+      }
+    ]
+  },
+  "sample_42": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999997073369
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.9264511689075204e-10
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.4285496452229545e-14
+      }
+    ]
+  },
+  "sample_43": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999937534364448
+      },
+      {
+        "crop": "cotton",
+        "confidence": 6.038229972346775e-06
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.1968197574710962e-07
+      }
+    ]
+  },
+  "sample_44": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9999776076809668
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.2384295537698922e-05
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.854818016852266e-09
+      }
+    ]
+  },
+  "sample_45": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9744424976368576
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.025557379009992953
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.2335314928073495e-07
+      }
+    ]
+  },
+  "sample_46": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9997480511338429
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.0002519488420998068
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.405725880492129e-11
+      }
+    ]
+  },
+  "sample_47": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.999665984962502
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00023259779991972168
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00010141525940858865
+      }
+    ]
+  },
+  "sample_48": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.5261888819660714e-88
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.6131398702990352e-96
+      }
+    ]
+  },
+  "sample_49": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999963129462381
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.6861482877208527e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.045881510479958e-10
+      }
+    ]
+  },
+  "sample_50": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 0.999999999965294
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.470508988236183e-11
+      },
+      {
+        "crop": "rice",
+        "confidence": 7.869121635456972e-16
+      }
+    ]
+  },
+  "sample_51": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999998666027
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.3281430794042987e-10
+      },
+      {
+        "crop": "coconut",
+        "confidence": 5.265142306771623e-13
+      }
+    ]
+  },
+  "sample_52": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999998899
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.968787505660571e-14
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.067439032593945e-14
+      }
+    ]
+  },
+  "sample_53": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.999999999999969
+      },
+      {
+        "crop": "rice",
+        "confidence": 3.102833104691969e-14
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.435254552678523e-21
+      }
+    ]
+  },
+  "sample_54": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.999999840248264
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.5970386580372299e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.785881652660365e-11
+      }
+    ]
+  },
+  "sample_55": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9966051896826581
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.002932944152061795
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.000460410227856717
+      }
+    ]
+  },
+  "sample_56": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 0.9999999990946149
+      },
+      {
+        "crop": "banana",
+        "confidence": 9.053848912285588e-10
+      },
+      {
+        "crop": "jute",
+        "confidence": 8.533904421465862e-19
+      }
+    ]
+  },
+  "sample_57": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "rice",
+        "confidence": 2.4488456754543067e-28
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.4589767599081407e-28
+      }
+    ]
+  },
+  "sample_58": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999740789421
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.5890241088497982e-08
+      },
+      {
+        "crop": "maize",
+        "confidence": 3.0816646316809457e-11
+      }
+    ]
+  },
+  "sample_59": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.998680612867596
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0011654886263908083
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0001531364006024791
+      }
+    ]
+  },
+  "sample_60": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9993062403249193
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00038502648477536645
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0001715822563663539
+      }
+    ]
+  },
+  "sample_61": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.999874295348853
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00012570465114565538
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.3265292475785153e-15
+      }
+    ]
+  },
+  "sample_62": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999992047365702
+      },
+      {
+        "crop": "maize",
+        "confidence": 7.436559417957196e-07
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.4076387605651233e-08
+      }
+    ]
+  },
+  "sample_63": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999981602726867
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.7307117480720248e-06
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.0901556495861479e-07
+      }
+    ]
+  },
+  "sample_64": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 0.9999973554969648
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.6445030346924563e-06
+      },
+      {
+        "crop": "coconut",
+        "confidence": 3.4940433629586677e-16
+      }
+    ]
+  },
+  "sample_65": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.999999999999166
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.914422133082134e-13
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.422003479647096e-13
+      }
+    ]
+  },
+  "sample_66": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.999999999999782
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.5545448687925585e-13
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 6.251963010452691e-14
+      }
+    ]
+  },
+  "sample_67": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 8.002958739378532e-19
+      },
+      {
+        "crop": "coffee",
+        "confidence": 7.35475545563453e-22
+      }
+    ]
+  },
+  "sample_68": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9997434878006742
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00020554018680728407
+      },
+      {
+        "crop": "maize",
+        "confidence": 4.937563623518709e-05
+      }
+    ]
+  },
+  "sample_69": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999720282982
+      },
+      {
+        "crop": "coconut",
+        "confidence": 2.7971701884811905e-08
+      },
+      {
+        "crop": "papaya",
+        "confidence": 4.345799527472068e-19
+      }
+    ]
+  },
+  "sample_70": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999349906
+      },
+      {
+        "crop": "rice",
+        "confidence": 6.484305476011798e-11
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.663498793196506e-13
+      }
+    ]
+  },
+  "sample_71": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999948700454
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 5.12995324367797e-09
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.3562091810571757e-15
+      }
+    ]
+  },
+  "sample_72": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999988243
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.1473066069759515e-12
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.843358094900494e-14
+      }
+    ]
+  },
+  "sample_73": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9999593139887435
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.800198224391251e-05
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.6769007903458417e-05
+      }
+    ]
+  },
+  "sample_74": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999999992
+      },
+      {
+        "crop": "jute",
+        "confidence": 7.423474501863875e-16
+      },
+      {
+        "crop": "rice",
+        "confidence": 5.3219348696733387e-17
+      }
+    ]
+  },
+  "sample_75": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999922985117
+      },
+      {
+        "crop": "jute",
+        "confidence": 7.701461868139573e-09
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.732167872340627e-14
+      }
+    ]
+  },
+  "sample_76": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9981308841872876
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0018690943143962531
+      },
+      {
+        "crop": "lentil",
+        "confidence": 2.148946090123583e-08
+      }
+    ]
+  },
+  "sample_77": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.999990586929917
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 8.45643719493618e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.519240703033549e-07
+      }
+    ]
+  },
+  "sample_78": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999985435682945
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.4562966445884031e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.324701841484823e-10
+      }
+    ]
+  },
+  "sample_79": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999998801098
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.198887522424609e-10
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.5035596406085312e-15
+      }
+    ]
+  },
+  "sample_80": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999991845714
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.743648502888602e-10
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.4106385098925222e-10
+      }
+    ]
+  },
+  "sample_81": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999999991
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.477010667827012e-16
+      },
+      {
+        "crop": "papaya",
+        "confidence": 8.246050564605143e-17
+      }
+    ]
+  },
+  "sample_82": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999969950917
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 3.0049083727950847e-09
+      },
+      {
+        "crop": "papaya",
+        "confidence": 4.1061840016667447e-23
+      }
+    ]
+  },
+  "sample_83": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.994117171496984
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.005882828503016091
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.7979552045147254e-18
+      }
+    ]
+  },
+  "sample_84": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999969100216077
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.089954832748503e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.891813681715575e-11
+      }
+    ]
+  },
+  "sample_85": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999995421973402
+      },
+      {
+        "crop": "coconut",
+        "confidence": 4.4810868872835147e-07
+      },
+      {
+        "crop": "papaya",
+        "confidence": 9.655500805926127e-09
+      }
+    ]
+  },
+  "sample_86": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 1.0
+      },
+      {
+        "crop": "coconut",
+        "confidence": 9.711966539718356e-19
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.0046159868443152e-22
+      }
+    ]
+  },
+  "sample_87": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999999146230164
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.906245758283942e-08
+      },
+      {
+        "crop": "maize",
+        "confidence": 3.6314518649346465e-08
+      }
+    ]
+  },
+  "sample_88": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999999932
+      },
+      {
+        "crop": "jute",
+        "confidence": 6.71621234501322e-15
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.7755042229756983e-17
+      }
+    ]
+  },
+  "sample_89": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "banana",
+        "confidence": 1.3140347969619172e-19
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.0866883624119817e-21
+      }
+    ]
+  },
+  "sample_90": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.999970490952553
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.9509047438589442e-05
+      },
+      {
+        "crop": "lentil",
+        "confidence": 7.486498639854939e-15
+      }
+    ]
+  },
+  "sample_91": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999991993946148
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.99866355352134e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 7.269390902325694e-10
+      }
+    ]
+  },
+  "sample_92": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9999386868428753
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 6.131315712341694e-05
+      },
+      {
+        "crop": "lentil",
+        "confidence": 1.521155389393415e-15
+      }
+    ]
+  },
+  "sample_93": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999999949947163
+      },
+      {
+        "crop": "maize",
+        "confidence": 5.0052188421871396e-09
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.475963173797843e-14
+      }
+    ]
+  },
+  "sample_94": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9961821229975942
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.0038178644119803576
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.2590425433726225e-08
+      }
+    ]
+  },
+  "sample_95": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 2.462646789590327e-52
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_96": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999997721252101
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.1962215318902888e-07
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.252636575482608e-09
+      }
+    ]
+  },
+  "sample_97": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.2053079997168823e-76
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.540632774463307e-82
+      }
+    ]
+  },
+  "sample_98": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.946236652233993
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.05376334424197905
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.5240278902676473e-09
+      }
+    ]
+  },
+  "sample_99": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999999956
+      },
+      {
+        "crop": "rice",
+        "confidence": 3.648327453998145e-15
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.286795080361902e-16
+      }
+    ]
+  },
+  "sample_100": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999998337441
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.662556584404107e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 6.314885498996675e-17
+      }
+    ]
+  },
+  "sample_101": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999445559269
+      },
+      {
+        "crop": "coconut",
+        "confidence": 5.544350391135281e-08
+      },
+      {
+        "crop": "papaya",
+        "confidence": 5.691021573560556e-13
+      }
+    ]
+  },
+  "sample_102": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999956
+      },
+      {
+        "crop": "coconut",
+        "confidence": 4.481591386513051e-15
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.787255300178524e-17
+      }
+    ]
+  },
+  "sample_103": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.0
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.248250682596117e-17
+      },
+      {
+        "crop": "maize",
+        "confidence": 7.11347545466472e-19
+      }
+    ]
+  },
+  "sample_104": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999979643
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.0219165066726446e-12
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.4111187441506354e-14
+      }
+    ]
+  },
+  "sample_105": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 1.0327765147981934e-76
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_106": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9990181505275323
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0009818494724675476
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.7159873466526786e-18
+      }
+    ]
+  },
+  "sample_107": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9979163970348632
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0020422355997151676
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.1299702732154266e-05
+      }
+    ]
+  },
+  "sample_108": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9999999496121895
+      },
+      {
+        "crop": "jute",
+        "confidence": 5.038778470974245e-08
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.480503299903533e-14
+      }
+    ]
+  },
+  "sample_109": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.998295226832344
+      },
+      {
+        "crop": "jute",
+        "confidence": 0.0017047731662658899
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.3903005278227257e-12
+      }
+    ]
+  },
+  "sample_110": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 6.477040683922629e-57
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_111": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999987018064131
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.2906459135874216e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 6.224005904647202e-09
+      }
+    ]
+  },
+  "sample_112": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999993285598413
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.665225352671466e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.0490250437178335e-07
+      }
+    ]
+  },
+  "sample_113": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 6.482604176927735e-66
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_114": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9998785670494915
+      },
+      {
+        "crop": "jute",
+        "confidence": 0.0001214329503401936
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0712797167595258e-13
+      }
+    ]
+  },
+  "sample_115": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999997470317774
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 2.529682225537701e-07
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.125037139786298e-22
+      }
+    ]
+  },
+  "sample_116": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9999232467158187
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.388487249700727e-05
+      },
+      {
+        "crop": "lentil",
+        "confidence": 3.160558515168109e-05
+      }
+    ]
+  },
+  "sample_117": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9992762902101885
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0007228954665133778
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.559661814071648e-07
+      }
+    ]
+  },
+  "sample_118": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999975266
+      },
+      {
+        "crop": "rice",
+        "confidence": 2.3454429727321493e-12
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.2788364193614876e-13
+      }
+    ]
+  },
+  "sample_119": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 1.0
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.7935267881094885e-18
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.28663436641644e-19
+      }
+    ]
+  },
+  "sample_120": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999925
+      },
+      {
+        "crop": "coconut",
+        "confidence": 7.349456444575073e-15
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.7148454988629996e-18
+      }
+    ]
+  },
+  "sample_121": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.8349553049360084e-76
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.59942040948635e-82
+      }
+    ]
+  },
+  "sample_122": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9994350816957165
+      },
+      {
+        "crop": "cotton",
+        "confidence": 0.000564699148472513
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.1269310945165913e-07
+      }
+    ]
+  },
+  "sample_123": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999222983002637
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.736601178669904e-05
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.323773184385022e-07
+      }
+    ]
+  },
+  "sample_124": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999007529939067
+      },
+      {
+        "crop": "cotton",
+        "confidence": 9.922877424720936e-05
+      },
+      {
+        "crop": "coffee",
+        "confidence": 9.536253381279925e-09
+      }
+    ]
+  },
+  "sample_125": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.95577310158874
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.04236531763248258
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 0.0017866818491109908
+      }
+    ]
+  },
+  "sample_126": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999967743336
+      },
+      {
+        "crop": "rice",
+        "confidence": 3.0159480789212355e-09
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.0971829899257477e-10
+      }
+    ]
+  },
+  "sample_127": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.999999926325491
+      },
+      {
+        "crop": "coconut",
+        "confidence": 7.367204760842809e-08
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.4614251186709947e-12
+      }
+    ]
+  },
+  "sample_128": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999999991
+      },
+      {
+        "crop": "jute",
+        "confidence": 7.66399812777104e-16
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.4222369327457612e-18
+      }
+    ]
+  },
+  "sample_129": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999969009657723
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.851605810894715e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.473666736854026e-07
+      }
+    ]
+  },
+  "sample_130": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999986861299763
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.1779129950617836e-06
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.3595702768311322e-07
+      }
+    ]
+  },
+  "sample_131": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.3843389284709758e-80
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.726999140095347e-83
+      }
+    ]
+  },
+  "sample_132": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.6379939146245672
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.3620060609752782
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.4400154319080527e-08
+      }
+    ]
+  },
+  "sample_133": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9998933052673885
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00010634863871778307
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.06318148121808e-07
+      }
+    ]
+  },
+  "sample_134": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9980379032644142
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.001962042255357209
+      },
+      {
+        "crop": "maize",
+        "confidence": 5.423767974425045e-08
+      }
+    ]
+  },
+  "sample_135": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999489141944844
+      },
+      {
+        "crop": "coffee",
+        "confidence": 5.1082984394103114e-05
+      },
+      {
+        "crop": "cotton",
+        "confidence": 2.6245620719073703e-09
+      }
+    ]
+  },
+  "sample_136": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 4.823660115898507e-62
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_137": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 5.732678845439554e-80
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.876726263146022e-86
+      }
+    ]
+  },
+  "sample_138": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9999999723615168
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.7638432973506786e-08
+      },
+      {
+        "crop": "coffee",
+        "confidence": 5.005483930019064e-14
+      }
+    ]
+  },
+  "sample_139": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999996863086044
+      },
+      {
+        "crop": "cotton",
+        "confidence": 2.866828675736885e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.7008151153962904e-08
+      }
+    ]
+  },
+  "sample_140": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.999998086773838
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.8066665593999282e-06
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0655960264519463e-07
+      }
+    ]
+  },
+  "sample_141": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.999999755623927
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.8595753165378148e-07
+      },
+      {
+        "crop": "rice",
+        "confidence": 5.841854152366215e-08
+      }
+    ]
+  },
+  "sample_142": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999999999902
+      },
+      {
+        "crop": "coconut",
+        "confidence": 9.755442331630636e-15
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.390862787669918e-20
+      }
+    ]
+  },
+  "sample_143": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999861177824
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.3875312661760688e-08
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 6.796891372891412e-12
+      }
+    ]
+  },
+  "sample_144": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9738848109521611
+      },
+      {
+        "crop": "jute",
+        "confidence": 0.02611518904598936
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.847491406537231e-12
+      }
+    ]
+  },
+  "sample_145": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.1706727287944652e-17
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.254260878589184e-19
+      }
+    ]
+  },
+  "sample_146": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.847921763171305e-19
+      },
+      {
+        "crop": "rice",
+        "confidence": 4.571722740242219e-20
+      }
+    ]
+  },
+  "sample_147": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999993
+      },
+      {
+        "crop": "coconut",
+        "confidence": 7.225411445355559e-16
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.8495647073245213e-19
+      }
+    ]
+  },
+  "sample_148": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.0
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.9358681050242957e-16
+      },
+      {
+        "crop": "maize",
+        "confidence": 6.3617021385581305e-21
+      }
+    ]
+  },
+  "sample_149": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9999559936013719
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.3602995916351266e-05
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.99646929128266e-07
+      }
+    ]
+  },
+  "sample_150": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999999904211752
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.564379135394627e-09
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.4385058268552648e-11
+      }
+    ]
+  },
+  "sample_151": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.6185919557543435e-78
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.4257535696515572e-80
+      }
+    ]
+  },
+  "sample_152": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999977506606592
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.7592078505506668e-06
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.901314901307696e-07
+      }
+    ]
+  },
+  "sample_153": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.999999998984753
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.0152455918168666e-09
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.3965389238479227e-15
+      }
+    ]
+  },
+  "sample_154": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9996150950158114
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0003835834623387389
+      },
+      {
+        "crop": "lentil",
+        "confidence": 1.2350102623864749e-06
+      }
+    ]
+  },
+  "sample_155": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.999999399287928
+      },
+      {
+        "crop": "cotton",
+        "confidence": 6.006365021251575e-07
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 6.959578474927846e-11
+      }
+    ]
+  },
+  "sample_156": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999940581
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.94101766729519e-12
+      },
+      {
+        "crop": "maize",
+        "confidence": 7.259598487978761e-16
+      }
+    ]
+  },
+  "sample_157": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999996120599
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 3.8772073649949895e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.1938476672926963e-13
+      }
+    ]
+  },
+  "sample_158": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 5.288327665454156e-86
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_159": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999997278616277
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.7194358885354306e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.9438289734819883e-10
+      }
+    ]
+  },
+  "sample_160": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9994873146326677
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.00026981571580791047
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00018381768497926655
+      }
+    ]
+  },
+  "sample_161": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.2680957201539614e-81
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.6761518909369444e-82
+      }
+    ]
+  },
+  "sample_162": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999998934425344
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 6.484092042484121e-08
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 2.1438688177359594e-08
+      }
+    ]
+  },
+  "sample_163": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999997428665497
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 2.2498681400561934e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.211087800577959e-08
+      }
+    ]
+  },
+  "sample_164": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9974438875889818
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0025561124110179997
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.5032835409743792e-21
+      }
+    ]
+  },
+  "sample_165": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999993075654
+      },
+      {
+        "crop": "jute",
+        "confidence": 6.924349428484849e-10
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.5466279866792346e-17
+      }
+    ]
+  },
+  "sample_166": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999951
+      },
+      {
+        "crop": "coconut",
+        "confidence": 4.938821212047748e-15
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.072188558967994e-19
+      }
+    ]
+  },
+  "sample_167": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999999896685456
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 5.174223086547448e-09
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.5657036649826984e-09
+      }
+    ]
+  },
+  "sample_168": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 3.690149604388607e-77
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_169": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999999237112
+      },
+      {
+        "crop": "coconut",
+        "confidence": 7.628884000922661e-11
+      },
+      {
+        "crop": "jute",
+        "confidence": 6.908842310483268e-20
+      }
+    ]
+  },
+  "sample_170": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 1.9362709895196864e-77
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_171": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999999956
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.427013182987051e-15
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.3476198967492502e-21
+      }
+    ]
+  },
+  "sample_172": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999999976414
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.9194741485719006e-12
+      },
+      {
+        "crop": "papaya",
+        "confidence": 4.3915003887999164e-13
+      }
+    ]
+  },
+  "sample_173": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 3.197001919252845e-26
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_174": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999990350180838
+      },
+      {
+        "crop": "maize",
+        "confidence": 9.647998594168178e-07
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.8205666752017784e-10
+      }
+    ]
+  },
+  "sample_175": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9996386239917675
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0002955869190264384
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 6.539201548653342e-05
+      }
+    ]
+  },
+  "sample_176": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999995186
+      },
+      {
+        "crop": "kidneybeans",
+        "confidence": 4.812699813026224e-13
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.7094462685823574e-18
+      }
+    ]
+  },
+  "sample_177": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 7.649076740057731e-74
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.8746329852788764e-74
+      }
+    ]
+  },
+  "sample_178": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9998663428715919
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.00010867034940650025
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.202912218951824e-05
+      }
+    ]
+  },
+  "sample_179": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9999330734926248
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 6.537209181006152e-05
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.36303431396183e-06
+      }
+    ]
+  },
+  "sample_180": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 1.530802131607983e-97
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_181": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999999983373
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.6626562828108205e-12
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.7926805756395247e-18
+      }
+    ]
+  },
+  "sample_182": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999068668000226
+      },
+      {
+        "crop": "maize",
+        "confidence": 9.313064168452287e-05
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.558292964393359e-09
+      }
+    ]
+  },
+  "sample_183": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 1.0
+      },
+      {
+        "crop": "rice",
+        "confidence": 5.401521841026144e-21
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.337489402845297e-24
+      }
+    ]
+  },
+  "sample_184": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999999895908
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.0409124118302448e-11
+      },
+      {
+        "crop": "papaya",
+        "confidence": 3.9772725055023006e-22
+      }
+    ]
+  },
+  "sample_185": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999987395
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.2225050996133064e-12
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.8074386927921427e-14
+      }
+    ]
+  },
+  "sample_186": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999995573373079
+      },
+      {
+        "crop": "coconut",
+        "confidence": 4.426626907840375e-07
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.3786485293369248e-15
+      }
+    ]
+  },
+  "sample_187": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999986314
+      },
+      {
+        "crop": "rice",
+        "confidence": 7.468150920173505e-13
+      },
+      {
+        "crop": "papaya",
+        "confidence": 6.211524670306307e-13
+      }
+    ]
+  },
+  "sample_188": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999871838391
+      },
+      {
+        "crop": "maize",
+        "confidence": 9.293384760048097e-09
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.5227754257217783e-09
+      }
+    ]
+  },
+  "sample_189": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.999706164886227
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0002938351136450288
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.279458293486391e-13
+      }
+    ]
+  },
+  "sample_190": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 9.19131063963041e-90
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_191": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.720607571412267e-83
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0771088396474293e-88
+      }
+    ]
+  },
+  "sample_192": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.999665311404676
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00024102507396962726
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.26323669235789e-05
+      }
+    ]
+  },
+  "sample_193": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999998800225441
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.0176760123122255e-07
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.8209854539659165e-08
+      }
+    ]
+  },
+  "sample_194": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999999823153
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 9.166186821540517e-12
+      },
+      {
+        "crop": "papaya",
+        "confidence": 8.518458028073122e-12
+      }
+    ]
+  },
+  "sample_195": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999979613756
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.035771580681174e-09
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.535742004646936e-12
+      }
+    ]
+  },
+  "sample_196": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 2.793550893472014e-76
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_197": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 5.762701304510354e-127
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_198": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9999878660493077
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.2125966502032392e-05
+      },
+      {
+        "crop": "papaya",
+        "confidence": 6.44828339868023e-09
+      }
+    ]
+  },
+  "sample_199": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "banana",
+        "confidence": 3.68763609198361e-19
+      },
+      {
+        "crop": "coconut",
+        "confidence": 9.686646281492191e-23
+      }
+    ]
+  },
+  "sample_200": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 6.2914175372197555e-21
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.1826508549678695e-22
+      }
+    ]
+  },
+  "sample_201": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 1.401252283305205e-19
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_202": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999899346
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.0064312861544022e-11
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.0396335848735095e-15
+      }
+    ]
+  },
+  "sample_203": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999988506535964
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.1470648998626178e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.2814161992432904e-09
+      }
+    ]
+  },
+  "sample_204": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999747158113
+      },
+      {
+        "crop": "coconut",
+        "confidence": 2.5284188698490484e-08
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.0171764571872284e-17
+      }
+    ]
+  },
+  "sample_205": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.999999999942597
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.7298830272205367e-11
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.0456801615359338e-13
+      }
+    ]
+  },
+  "sample_206": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999996970680324
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.0222803829884805e-07
+      },
+      {
+        "crop": "coconut",
+        "confidence": 5.455193627490775e-10
+      }
+    ]
+  },
+  "sample_207": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.5076872763690962
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.4915307461309555
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0007722653729000956
+      }
+    ]
+  },
+  "sample_208": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 0.9999999999999822
+      },
+      {
+        "crop": "banana",
+        "confidence": 1.3778750484966955e-14
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 3.7125082751979816e-15
+      }
+    ]
+  },
+  "sample_209": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999981639187
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.8360812068370821e-09
+      },
+      {
+        "crop": "papaya",
+        "confidence": 7.23449449455293e-18
+      }
+    ]
+  },
+  "sample_210": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.7589145773012325e-86
+      },
+      {
+        "crop": "coffee",
+        "confidence": 9.679704338957002e-92
+      }
+    ]
+  },
+  "sample_211": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 3.4331136575973543e-77
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_212": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.995739387932715
+      },
+      {
+        "crop": "cotton",
+        "confidence": 0.004258478417608215
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 2.1012674395024687e-06
+      }
+    ]
+  },
+  "sample_213": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 9.586094880151209e-89
+      },
+      {
+        "crop": "kidneybeans",
+        "confidence": 3.939166582781303e-93
+      }
+    ]
+  },
+  "sample_214": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999999858
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.4361155814908577e-14
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.7333739362836586e-18
+      }
+    ]
+  },
+  "sample_215": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999998446938
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.0930888981242899e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 3.847357459972559e-11
+      }
+    ]
+  },
+  "sample_216": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999984258578835
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.5741420227134716e-06
+      },
+      {
+        "crop": "papaya",
+        "confidence": 9.385689860444882e-14
+      }
+    ]
+  },
+  "sample_217": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999089769389827
+      },
+      {
+        "crop": "cotton",
+        "confidence": 9.095289694372466e-05
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.743026405589541e-08
+      }
+    ]
+  },
+  "sample_218": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999998
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.5820934165663855e-16
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.2729364640122514e-17
+      }
+    ]
+  },
+  "sample_219": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9585250758204658
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.04147485900709213
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.517244215963271e-08
+      }
+    ]
+  },
+  "sample_220": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999988567033836
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.1408613585922992e-06
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.435257753284906e-09
+      }
+    ]
+  },
+  "sample_221": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9999994305691784
+      },
+      {
+        "crop": "maize",
+        "confidence": 5.694178087763255e-07
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.301277560032631e-11
+      }
+    ]
+  },
+  "sample_222": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999998850326537
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 8.38788159336477e-08
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.4345634767902415e-08
+      }
+    ]
+  },
+  "sample_223": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 6.69578768648404e-29
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_224": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999955100689679
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.488602148810738e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.3270499848751171e-09
+      }
+    ]
+  },
+  "sample_225": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9949505398667456
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.004317005956556993
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 0.000704849560458099
+      }
+    ]
+  },
+  "sample_226": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999922089
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.774700017172237e-12
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.7053952688094305e-14
+      }
+    ]
+  },
+  "sample_227": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.4766328162338207e-22
+      },
+      {
+        "crop": "coconut",
+        "confidence": 1.1361193206702774e-24
+      }
+    ]
+  },
+  "sample_228": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999961818414763
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.447080733027769e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.7096249291345846e-07
+      }
+    ]
+  },
+  "sample_229": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 1.0251066144648382e-80
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_230": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 0.9999999999986522
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.2015434156295016e-12
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.4636856226189867e-13
+      }
+    ]
+  },
+  "sample_231": {
+    "true_crop": "rice",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.7400505657555887
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.2599493982135761
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.603083535240206e-08
+      }
+    ]
+  },
+  "sample_232": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 9.159342159739052e-78
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.1889325007005092e-83
+      }
+    ]
+  },
+  "sample_233": {
+    "true_crop": "maize",
+    "predicted_crop": "maize",
+    "top3_predictions": [
+      {
+        "crop": "maize",
+        "confidence": 0.9999939915031024
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.7674881800005635e-06
+      },
+      {
+        "crop": "cotton",
+        "confidence": 2.2410072246397917e-06
+      }
+    ]
+  },
+  "sample_234": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9999999999903002
+      },
+      {
+        "crop": "coffee",
+        "confidence": 9.345012951643116e-12
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.5470565114052735e-13
+      }
+    ]
+  },
+  "sample_235": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999669
+      },
+      {
+        "crop": "coconut",
+        "confidence": 3.3101023728901555e-14
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.383022334110095e-18
+      }
+    ]
+  },
+  "sample_236": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9992193115558131
+      },
+      {
+        "crop": "lentil",
+        "confidence": 0.0004470711616323961
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0003009980658619484
+      }
+    ]
+  },
+  "sample_237": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999999578
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.0169723766526884e-14
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.9325858050540004e-15
+      }
+    ]
+  },
+  "sample_238": {
+    "true_crop": "rice",
+    "predicted_crop": "rice",
+    "top3_predictions": [
+      {
+        "crop": "rice",
+        "confidence": 0.9969396766491782
+      },
+      {
+        "crop": "jute",
+        "confidence": 0.0030603233506675855
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.5408797359415742e-13
+      }
+    ]
+  },
+  "sample_239": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 1.9098428258448475e-50
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_240": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9995357838987564
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00046421610124362925
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.8049715101169876e-20
+      }
+    ]
+  },
+  "sample_241": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9996481054493571
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.0003518943020652906
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.485776179110924e-10
+      }
+    ]
+  },
+  "sample_242": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999576591870544
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.2315354414652835e-05
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.764584362672256e-08
+      }
+    ]
+  },
+  "sample_243": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999838071640464
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.619242770082132e-05
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.957473634600987e-10
+      }
+    ]
+  },
+  "sample_244": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.999999999999996
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.306562827679648e-15
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.177077072306533e-16
+      }
+    ]
+  },
+  "sample_245": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 1.487062408211322e-60
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_246": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.931752831654351
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.06766866210931785
+      },
+      {
+        "crop": "blackgram",
+        "confidence": 0.00034213201393787216
+      }
+    ]
+  },
+  "sample_247": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 1.0
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 7.676067745157198e-22
+      },
+      {
+        "crop": "banana",
+        "confidence": 5.604510859902386e-23
+      }
+    ]
+  },
+  "sample_248": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999993481712915
+      },
+      {
+        "crop": "coconut",
+        "confidence": 6.5182855791495e-07
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.4867682132206562e-13
+      }
+    ]
+  },
+  "sample_249": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 4.1708998614700316e-80
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.251785270421155e-85
+      }
+    ]
+  },
+  "sample_250": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9998845118548576
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0001154878057333296
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.3940901285620265e-10
+      }
+    ]
+  },
+  "sample_251": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9985991463715814
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0014008536284185566
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 3.447508449092354e-18
+      }
+    ]
+  },
+  "sample_252": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.9999999999915685
+      },
+      {
+        "crop": "maize",
+        "confidence": 8.198519866934817e-12
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 2.3269640891098046e-13
+      }
+    ]
+  },
+  "sample_253": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9904033570227672
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.00959550504070656
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.1379257980152355e-06
+      }
+    ]
+  },
+  "sample_254": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999998579342
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 1.420657809563965e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 2.5029463830595316e-17
+      }
+    ]
+  },
+  "sample_255": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999423673883
+      },
+      {
+        "crop": "coconut",
+        "confidence": 5.763257862859774e-08
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.5387128066418964e-14
+      }
+    ]
+  },
+  "sample_256": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9999983050013647
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 9.110441096016137e-07
+      },
+      {
+        "crop": "lentil",
+        "confidence": 5.515596607911198e-07
+      }
+    ]
+  },
+  "sample_257": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 8.886343838155225e-85
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.2193072981095384e-92
+      }
+    ]
+  },
+  "sample_258": {
+    "true_crop": "muskmelon",
+    "predicted_crop": "muskmelon",
+    "top3_predictions": [
+      {
+        "crop": "muskmelon",
+        "confidence": 0.9999999999995008
+      },
+      {
+        "crop": "watermelon",
+        "confidence": 3.451527818958209e-13
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.5381740095090382e-13
+      }
+    ]
+  },
+  "sample_259": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999994714905
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.285088256747141e-10
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 5.56636694037004e-16
+      }
+    ]
+  },
+  "sample_260": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.0475496506886325e-61
+      },
+      {
+        "crop": "coffee",
+        "confidence": 4.0868980291331763e-66
+      }
+    ]
+  },
+  "sample_261": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999953613
+      },
+      {
+        "crop": "rice",
+        "confidence": 4.638355162563488e-12
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.744958434145019e-16
+      }
+    ]
+  },
+  "sample_262": {
+    "true_crop": "chickpea",
+    "predicted_crop": "chickpea",
+    "top3_predictions": [
+      {
+        "crop": "chickpea",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.914513912845053e-79
+      },
+      {
+        "crop": "coffee",
+        "confidence": 2.5763840024283565e-80
+      }
+    ]
+  },
+  "sample_263": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.999999999391493
+      },
+      {
+        "crop": "coconut",
+        "confidence": 6.085032681454473e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 3.773650627753351e-15
+      }
+    ]
+  },
+  "sample_264": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999999953863303
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.6117669908445445e-09
+      },
+      {
+        "crop": "maize",
+        "confidence": 1.842198962389403e-12
+      }
+    ]
+  },
+  "sample_265": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9986496251060862
+      },
+      {
+        "crop": "lentil",
+        "confidence": 0.0013432750370291464
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 7.0997319618874874e-06
+      }
+    ]
+  },
+  "sample_266": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.999865321684433
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.00013467819582768404
+      },
+      {
+        "crop": "coffee",
+        "confidence": 1.1970046115003382e-10
+      }
+    ]
+  },
+  "sample_267": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9511656876533531
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.04883394653367819
+      },
+      {
+        "crop": "coffee",
+        "confidence": 3.6581296340088017e-07
+      }
+    ]
+  },
+  "sample_268": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 2.528193216630398e-43
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_269": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9983505326461289
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.0016494673538709592
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.409503844140938e-20
+      }
+    ]
+  },
+  "sample_270": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 1.0
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.9695706145868335e-17
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.732029962649668e-20
+      }
+    ]
+  },
+  "sample_271": {
+    "true_crop": "papaya",
+    "predicted_crop": "papaya",
+    "top3_predictions": [
+      {
+        "crop": "papaya",
+        "confidence": 0.999999999998674
+      },
+      {
+        "crop": "jute",
+        "confidence": 1.3257833207985577e-12
+      },
+      {
+        "crop": "rice",
+        "confidence": 3.451325676178079e-17
+      }
+    ]
+  },
+  "sample_272": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999911094486
+      },
+      {
+        "crop": "jute",
+        "confidence": 8.890551148618431e-09
+      },
+      {
+        "crop": "maize",
+        "confidence": 4.298083193918263e-16
+      }
+    ]
+  },
+  "sample_273": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9998058596497824
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00019413984815666813
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 5.020608865650546e-10
+      }
+    ]
+  },
+  "sample_274": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 1.0
+      },
+      {
+        "crop": "jute",
+        "confidence": 5.949433789755861e-17
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.414794940361999e-21
+      }
+    ]
+  },
+  "sample_275": {
+    "true_crop": "coconut",
+    "predicted_crop": "coconut",
+    "top3_predictions": [
+      {
+        "crop": "coconut",
+        "confidence": 0.9999999999999076
+      },
+      {
+        "crop": "jute",
+        "confidence": 9.243712162138517e-14
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 8.924614368435565e-19
+      }
+    ]
+  },
+  "sample_276": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9855875634478417
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.012395834943790526
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.0017285365455124767
+      }
+    ]
+  },
+  "sample_277": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9947346648467259
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.005066476858629131
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.00018678099562475706
+      }
+    ]
+  },
+  "sample_278": {
+    "true_crop": "kidneybeans",
+    "predicted_crop": "kidneybeans",
+    "top3_predictions": [
+      {
+        "crop": "kidneybeans",
+        "confidence": 0.9990893135165677
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.000910686482110674
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.3215390492270996e-12
+      }
+    ]
+  },
+  "sample_279": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999957095495249
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 4.271785957744236e-06
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.7921872140439302e-08
+      }
+    ]
+  },
+  "sample_280": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999999961035875
+      },
+      {
+        "crop": "jute",
+        "confidence": 3.89641232689254e-09
+      },
+      {
+        "crop": "maize",
+        "confidence": 9.089741205251532e-17
+      }
+    ]
+  },
+  "sample_281": {
+    "true_crop": "cotton",
+    "predicted_crop": "cotton",
+    "top3_predictions": [
+      {
+        "crop": "cotton",
+        "confidence": 0.9996399155477798
+      },
+      {
+        "crop": "maize",
+        "confidence": 0.00036007791962927376
+      },
+      {
+        "crop": "coffee",
+        "confidence": 6.532590855699603e-09
+      }
+    ]
+  },
+  "sample_282": {
+    "true_crop": "grapes",
+    "predicted_crop": "grapes",
+    "top3_predictions": [
+      {
+        "crop": "grapes",
+        "confidence": 1.0
+      },
+      {
+        "crop": "apple",
+        "confidence": 2.4977663348413995e-21
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_283": {
+    "true_crop": "coffee",
+    "predicted_crop": "coffee",
+    "top3_predictions": [
+      {
+        "crop": "coffee",
+        "confidence": 0.9999972189281437
+      },
+      {
+        "crop": "jute",
+        "confidence": 2.7810681200445865e-06
+      },
+      {
+        "crop": "maize",
+        "confidence": 3.736425214498001e-12
+      }
+    ]
+  },
+  "sample_284": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.9668984716003045
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.02748029894610815
+      },
+      {
+        "crop": "lentil",
+        "confidence": 0.004733613031338804
+      }
+    ]
+  },
+  "sample_285": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.988631059382219
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.011368940617780487
+      },
+      {
+        "crop": "lentil",
+        "confidence": 8.076599310454289e-16
+      }
+    ]
+  },
+  "sample_286": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9997957212875378
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.00017285619232764715
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 1.8303007578081585e-05
+      }
+    ]
+  },
+  "sample_287": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 1.0
+      },
+      {
+        "crop": "papaya",
+        "confidence": 1.409194800787735e-18
+      },
+      {
+        "crop": "rice",
+        "confidence": 8.177247561664339e-19
+      }
+    ]
+  },
+  "sample_288": {
+    "true_crop": "pomegranate",
+    "predicted_crop": "pomegranate",
+    "top3_predictions": [
+      {
+        "crop": "pomegranate",
+        "confidence": 0.9999999993210889
+      },
+      {
+        "crop": "coconut",
+        "confidence": 6.789110126764113e-10
+      },
+      {
+        "crop": "papaya",
+        "confidence": 3.010145225452301e-17
+      }
+    ]
+  },
+  "sample_289": {
+    "true_crop": "apple",
+    "predicted_crop": "apple",
+    "top3_predictions": [
+      {
+        "crop": "apple",
+        "confidence": 1.0
+      },
+      {
+        "crop": "grapes",
+        "confidence": 9.777609362560479e-77
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 0.0
+      }
+    ]
+  },
+  "sample_290": {
+    "true_crop": "orange",
+    "predicted_crop": "orange",
+    "top3_predictions": [
+      {
+        "crop": "orange",
+        "confidence": 0.9999999999999951
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.1928157377536405e-15
+      },
+      {
+        "crop": "pomegranate",
+        "confidence": 2.082906811378418e-15
+      }
+    ]
+  },
+  "sample_291": {
+    "true_crop": "mango",
+    "predicted_crop": "mango",
+    "top3_predictions": [
+      {
+        "crop": "mango",
+        "confidence": 0.9999991157327998
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 8.355347504408055e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 4.873244548942592e-08
+      }
+    ]
+  },
+  "sample_292": {
+    "true_crop": "jute",
+    "predicted_crop": "jute",
+    "top3_predictions": [
+      {
+        "crop": "jute",
+        "confidence": 0.9834466515381312
+      },
+      {
+        "crop": "rice",
+        "confidence": 0.01655334038343065
+      },
+      {
+        "crop": "coffee",
+        "confidence": 8.078438134535697e-09
+      }
+    ]
+  },
+  "sample_293": {
+    "true_crop": "banana",
+    "predicted_crop": "banana",
+    "top3_predictions": [
+      {
+        "crop": "banana",
+        "confidence": 1.0
+      },
+      {
+        "crop": "rice",
+        "confidence": 5.949347613553493e-18
+      },
+      {
+        "crop": "jute",
+        "confidence": 5.494143753027692e-20
+      }
+    ]
+  },
+  "sample_294": {
+    "true_crop": "lentil",
+    "predicted_crop": "lentil",
+    "top3_predictions": [
+      {
+        "crop": "lentil",
+        "confidence": 0.9960382232287699
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 0.0037441203476575825
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.000176419532988325
+      }
+    ]
+  },
+  "sample_295": {
+    "true_crop": "mungbean",
+    "predicted_crop": "mungbean",
+    "top3_predictions": [
+      {
+        "crop": "mungbean",
+        "confidence": 0.9999989764084777
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 7.193614107373755e-07
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 3.0353039412042253e-07
+      }
+    ]
+  },
+  "sample_296": {
+    "true_crop": "blackgram",
+    "predicted_crop": "blackgram",
+    "top3_predictions": [
+      {
+        "crop": "blackgram",
+        "confidence": 0.999984939144256
+      },
+      {
+        "crop": "lentil",
+        "confidence": 1.1881659672376723e-05
+      },
+      {
+        "crop": "pigeonpeas",
+        "confidence": 2.3368750494816293e-06
+      }
+    ]
+  },
+  "sample_297": {
+    "true_crop": "mothbeans",
+    "predicted_crop": "mothbeans",
+    "top3_predictions": [
+      {
+        "crop": "mothbeans",
+        "confidence": 0.9999407914283778
+      },
+      {
+        "crop": "lentil",
+        "confidence": 4.8327123150194727e-05
+      },
+      {
+        "crop": "maize",
+        "confidence": 5.944229155090534e-06
+      }
+    ]
+  },
+  "sample_298": {
+    "true_crop": "watermelon",
+    "predicted_crop": "watermelon",
+    "top3_predictions": [
+      {
+        "crop": "watermelon",
+        "confidence": 0.9999999999999887
+      },
+      {
+        "crop": "rice",
+        "confidence": 1.1284927656994564e-14
+      },
+      {
+        "crop": "coffee",
+        "confidence": 5.468693715420285e-17
+      }
+    ]
+  },
+  "sample_299": {
+    "true_crop": "pigeonpeas",
+    "predicted_crop": "pigeonpeas",
+    "top3_predictions": [
+      {
+        "crop": "pigeonpeas",
+        "confidence": 0.999999572103743
+      },
+      {
+        "crop": "maize",
+        "confidence": 2.5310970212216264e-07
+      },
+      {
+        "crop": "mothbeans",
+        "confidence": 1.7478655472253995e-07
+      }
+    ]
+  }
+}

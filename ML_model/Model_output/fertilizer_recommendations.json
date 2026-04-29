@@ -1,0 +1,1502 @@
+{
+  "sample_0": {
+    "actual_fertilizer_usage": 79.62804323875835,
+    "predicted_fertilizer_usage": 128.8028283659034,
+    "model": "SVR"
+  },
+  "sample_1": {
+    "actual_fertilizer_usage": 130.61575212717233,
+    "predicted_fertilizer_usage": 131.79721328069354,
+    "model": "SVR"
+  },
+  "sample_2": {
+    "actual_fertilizer_usage": 81.9316744947925,
+    "predicted_fertilizer_usage": 123.80427252790791,
+    "model": "SVR"
+  },
+  "sample_3": {
+    "actual_fertilizer_usage": 114.98219635444806,
+    "predicted_fertilizer_usage": 126.9179294540804,
+    "model": "SVR"
+  },
+  "sample_4": {
+    "actual_fertilizer_usage": 181.41354229855995,
+    "predicted_fertilizer_usage": 126.35210396596011,
+    "model": "SVR"
+  },
+  "sample_5": {
+    "actual_fertilizer_usage": 105.97283401491156,
+    "predicted_fertilizer_usage": 128.09218604769273,
+    "model": "SVR"
+  },
+  "sample_6": {
+    "actual_fertilizer_usage": 166.40316489001674,
+    "predicted_fertilizer_usage": 123.00660669956318,
+    "model": "SVR"
+  },
+  "sample_7": {
+    "actual_fertilizer_usage": 169.3729531513219,
+    "predicted_fertilizer_usage": 124.94992073514848,
+    "model": "SVR"
+  },
+  "sample_8": {
+    "actual_fertilizer_usage": 94.59863293422804,
+    "predicted_fertilizer_usage": 125.68768125728813,
+    "model": "SVR"
+  },
+  "sample_9": {
+    "actual_fertilizer_usage": 192.71602737962223,
+    "predicted_fertilizer_usage": 123.58341157902052,
+    "model": "SVR"
+  },
+  "sample_10": {
+    "actual_fertilizer_usage": 119.50298824045484,
+    "predicted_fertilizer_usage": 122.90643351609206,
+    "model": "SVR"
+  },
+  "sample_11": {
+    "actual_fertilizer_usage": 177.53011086159125,
+    "predicted_fertilizer_usage": 126.04807351402279,
+    "model": "SVR"
+  },
+  "sample_12": {
+    "actual_fertilizer_usage": 169.73686727741472,
+    "predicted_fertilizer_usage": 127.2251245890511,
+    "model": "SVR"
+  },
+  "sample_13": {
+    "actual_fertilizer_usage": 170.1537412234884,
+    "predicted_fertilizer_usage": 124.87621665433952,
+    "model": "SVR"
+  },
+  "sample_14": {
+    "actual_fertilizer_usage": 151.80501921476332,
+    "predicted_fertilizer_usage": 127.01980331742433,
+    "model": "SVR"
+  },
+  "sample_15": {
+    "actual_fertilizer_usage": 182.88175156487472,
+    "predicted_fertilizer_usage": 128.3367449679442,
+    "model": "SVR"
+  },
+  "sample_16": {
+    "actual_fertilizer_usage": 135.8812099297652,
+    "predicted_fertilizer_usage": 125.72259159355802,
+    "model": "SVR"
+  },
+  "sample_17": {
+    "actual_fertilizer_usage": 183.8360159360633,
+    "predicted_fertilizer_usage": 128.0489914364948,
+    "model": "SVR"
+  },
+  "sample_18": {
+    "actual_fertilizer_usage": 94.40254529005638,
+    "predicted_fertilizer_usage": 127.48726476565452,
+    "model": "SVR"
+  },
+  "sample_19": {
+    "actual_fertilizer_usage": 63.17126024087995,
+    "predicted_fertilizer_usage": 129.29920217135594,
+    "model": "SVR"
+  },
+  "sample_20": {
+    "actual_fertilizer_usage": 152.11563219325274,
+    "predicted_fertilizer_usage": 123.55656277864033,
+    "model": "SVR"
+  },
+  "sample_21": {
+    "actual_fertilizer_usage": 142.17322355458816,
+    "predicted_fertilizer_usage": 127.32323623649194,
+    "model": "SVR"
+  },
+  "sample_22": {
+    "actual_fertilizer_usage": 157.6281074590163,
+    "predicted_fertilizer_usage": 127.44423080534476,
+    "model": "SVR"
+  },
+  "sample_23": {
+    "actual_fertilizer_usage": 107.33412752411095,
+    "predicted_fertilizer_usage": 123.51221339524578,
+    "model": "SVR"
+  },
+  "sample_24": {
+    "actual_fertilizer_usage": 73.09052931264073,
+    "predicted_fertilizer_usage": 123.38399219967631,
+    "model": "SVR"
+  },
+  "sample_25": {
+    "actual_fertilizer_usage": 79.66631936179628,
+    "predicted_fertilizer_usage": 124.69638505090771,
+    "model": "SVR"
+  },
+  "sample_26": {
+    "actual_fertilizer_usage": 90.32702492013723,
+    "predicted_fertilizer_usage": 127.91277437092253,
+    "model": "SVR"
+  },
+  "sample_27": {
+    "actual_fertilizer_usage": 179.40272482446582,
+    "predicted_fertilizer_usage": 125.72653853257388,
+    "model": "SVR"
+  },
+  "sample_28": {
+    "actual_fertilizer_usage": 77.95457635828373,
+    "predicted_fertilizer_usage": 125.51886817821915,
+    "model": "SVR"
+  },
+  "sample_29": {
+    "actual_fertilizer_usage": 123.11369498702734,
+    "predicted_fertilizer_usage": 126.52922755826722,
+    "model": "SVR"
+  },
+  "sample_30": {
+    "actual_fertilizer_usage": 182.6310306728817,
+    "predicted_fertilizer_usage": 127.46494630905195,
+    "model": "SVR"
+  },
+  "sample_31": {
+    "actual_fertilizer_usage": 192.64825248339085,
+    "predicted_fertilizer_usage": 124.16025898708145,
+    "model": "SVR"
+  },
+  "sample_32": {
+    "actual_fertilizer_usage": 159.0952197795702,
+    "predicted_fertilizer_usage": 124.46672516911005,
+    "model": "SVR"
+  },
+  "sample_33": {
+    "actual_fertilizer_usage": 81.81545760654961,
+    "predicted_fertilizer_usage": 124.61588615179868,
+    "model": "SVR"
+  },
+  "sample_34": {
+    "actual_fertilizer_usage": 189.47641097269684,
+    "predicted_fertilizer_usage": 122.48660712099525,
+    "model": "SVR"
+  },
+  "sample_35": {
+    "actual_fertilizer_usage": 93.71657364838556,
+    "predicted_fertilizer_usage": 121.54356980181012,
+    "model": "SVR"
+  },
+  "sample_36": {
+    "actual_fertilizer_usage": 138.81985669420368,
+    "predicted_fertilizer_usage": 128.03079777280038,
+    "model": "SVR"
+  },
+  "sample_37": {
+    "actual_fertilizer_usage": 111.93346662648948,
+    "predicted_fertilizer_usage": 123.03179110144652,
+    "model": "SVR"
+  },
+  "sample_38": {
+    "actual_fertilizer_usage": 197.4292169939028,
+    "predicted_fertilizer_usage": 125.34510563156815,
+    "model": "SVR"
+  },
+  "sample_39": {
+    "actual_fertilizer_usage": 77.50585042481956,
+    "predicted_fertilizer_usage": 125.50467862512032,
+    "model": "SVR"
+  },
+  "sample_40": {
+    "actual_fertilizer_usage": 178.76407708699185,
+    "predicted_fertilizer_usage": 126.10666450401492,
+    "model": "SVR"
+  },
+  "sample_41": {
+    "actual_fertilizer_usage": 150.25666850684064,
+    "predicted_fertilizer_usage": 127.58519545829623,
+    "model": "SVR"
+  },
+  "sample_42": {
+    "actual_fertilizer_usage": 124.28650757682946,
+    "predicted_fertilizer_usage": 124.9870638378452,
+    "model": "SVR"
+  },
+  "sample_43": {
+    "actual_fertilizer_usage": 50.5137904119127,
+    "predicted_fertilizer_usage": 124.86310993288032,
+    "model": "SVR"
+  },
+  "sample_44": {
+    "actual_fertilizer_usage": 179.90972750152187,
+    "predicted_fertilizer_usage": 124.3444024098735,
+    "model": "SVR"
+  },
+  "sample_45": {
+    "actual_fertilizer_usage": 191.48394745399847,
+    "predicted_fertilizer_usage": 123.51190426477774,
+    "model": "SVR"
+  },
+  "sample_46": {
+    "actual_fertilizer_usage": 94.68018892581722,
+    "predicted_fertilizer_usage": 128.15764820234835,
+    "model": "SVR"
+  },
+  "sample_47": {
+    "actual_fertilizer_usage": 174.81614704427233,
+    "predicted_fertilizer_usage": 127.82248425990107,
+    "model": "SVR"
+  },
+  "sample_48": {
+    "actual_fertilizer_usage": 106.2236939279766,
+    "predicted_fertilizer_usage": 130.43773569168658,
+    "model": "SVR"
+  },
+  "sample_49": {
+    "actual_fertilizer_usage": 130.07543366050697,
+    "predicted_fertilizer_usage": 127.52982031699933,
+    "model": "SVR"
+  },
+  "sample_50": {
+    "actual_fertilizer_usage": 154.0690890069302,
+    "predicted_fertilizer_usage": 124.52829238332318,
+    "model": "SVR"
+  },
+  "sample_51": {
+    "actual_fertilizer_usage": 132.539808630373,
+    "predicted_fertilizer_usage": 124.99797333586378,
+    "model": "SVR"
+  },
+  "sample_52": {
+    "actual_fertilizer_usage": 124.78550780130074,
+    "predicted_fertilizer_usage": 124.94304494464863,
+    "model": "SVR"
+  },
+  "sample_53": {
+    "actual_fertilizer_usage": 64.58607772384984,
+    "predicted_fertilizer_usage": 123.95255514654602,
+    "model": "SVR"
+  },
+  "sample_54": {
+    "actual_fertilizer_usage": 172.23787995872692,
+    "predicted_fertilizer_usage": 124.66692568785042,
+    "model": "SVR"
+  },
+  "sample_55": {
+    "actual_fertilizer_usage": 138.02610245594045,
+    "predicted_fertilizer_usage": 125.34691742577135,
+    "model": "SVR"
+  },
+  "sample_56": {
+    "actual_fertilizer_usage": 114.74288319379257,
+    "predicted_fertilizer_usage": 128.43258297334447,
+    "model": "SVR"
+  },
+  "sample_57": {
+    "actual_fertilizer_usage": 93.02423841221172,
+    "predicted_fertilizer_usage": 127.81793390605003,
+    "model": "SVR"
+  },
+  "sample_58": {
+    "actual_fertilizer_usage": 188.24374717444857,
+    "predicted_fertilizer_usage": 126.14156071202943,
+    "model": "SVR"
+  },
+  "sample_59": {
+    "actual_fertilizer_usage": 86.03300245354444,
+    "predicted_fertilizer_usage": 124.10286460522403,
+    "model": "SVR"
+  },
+  "sample_60": {
+    "actual_fertilizer_usage": 108.49218094873126,
+    "predicted_fertilizer_usage": 125.87951758332056,
+    "model": "SVR"
+  },
+  "sample_61": {
+    "actual_fertilizer_usage": 180.31079213191427,
+    "predicted_fertilizer_usage": 127.63718400065493,
+    "model": "SVR"
+  },
+  "sample_62": {
+    "actual_fertilizer_usage": 80.53423027896366,
+    "predicted_fertilizer_usage": 124.26094892716814,
+    "model": "SVR"
+  },
+  "sample_63": {
+    "actual_fertilizer_usage": 113.38844856342548,
+    "predicted_fertilizer_usage": 125.4828085767989,
+    "model": "SVR"
+  },
+  "sample_64": {
+    "actual_fertilizer_usage": 134.12398555651336,
+    "predicted_fertilizer_usage": 126.48481479745578,
+    "model": "SVR"
+  },
+  "sample_65": {
+    "actual_fertilizer_usage": 94.53547347950274,
+    "predicted_fertilizer_usage": 127.64498957394812,
+    "model": "SVR"
+  },
+  "sample_66": {
+    "actual_fertilizer_usage": 171.42217387702792,
+    "predicted_fertilizer_usage": 123.96112986412274,
+    "model": "SVR"
+  },
+  "sample_67": {
+    "actual_fertilizer_usage": 125.66994046168377,
+    "predicted_fertilizer_usage": 123.87129464772623,
+    "model": "SVR"
+  },
+  "sample_68": {
+    "actual_fertilizer_usage": 52.16698676252896,
+    "predicted_fertilizer_usage": 127.61094412456958,
+    "model": "SVR"
+  },
+  "sample_69": {
+    "actual_fertilizer_usage": 183.49783908910868,
+    "predicted_fertilizer_usage": 124.54903922899786,
+    "model": "SVR"
+  },
+  "sample_70": {
+    "actual_fertilizer_usage": 141.19355893864417,
+    "predicted_fertilizer_usage": 129.19478733354862,
+    "model": "SVR"
+  },
+  "sample_71": {
+    "actual_fertilizer_usage": 186.9399583187092,
+    "predicted_fertilizer_usage": 126.43008918565445,
+    "model": "SVR"
+  },
+  "sample_72": {
+    "actual_fertilizer_usage": 118.58062381506628,
+    "predicted_fertilizer_usage": 124.31477622483827,
+    "model": "SVR"
+  },
+  "sample_73": {
+    "actual_fertilizer_usage": 77.51230591761626,
+    "predicted_fertilizer_usage": 125.74461962876053,
+    "model": "SVR"
+  },
+  "sample_74": {
+    "actual_fertilizer_usage": 153.79970077928374,
+    "predicted_fertilizer_usage": 124.98769500185288,
+    "model": "SVR"
+  },
+  "sample_75": {
+    "actual_fertilizer_usage": 129.9997512190551,
+    "predicted_fertilizer_usage": 125.23862311279841,
+    "model": "SVR"
+  },
+  "sample_76": {
+    "actual_fertilizer_usage": 193.74679060695505,
+    "predicted_fertilizer_usage": 125.0215440063019,
+    "model": "SVR"
+  },
+  "sample_77": {
+    "actual_fertilizer_usage": 144.46740640892386,
+    "predicted_fertilizer_usage": 125.93229037454513,
+    "model": "SVR"
+  },
+  "sample_78": {
+    "actual_fertilizer_usage": 120.03831653295757,
+    "predicted_fertilizer_usage": 129.57440806911714,
+    "model": "SVR"
+  },
+  "sample_79": {
+    "actual_fertilizer_usage": 106.14279701735036,
+    "predicted_fertilizer_usage": 128.39040382598347,
+    "model": "SVR"
+  },
+  "sample_80": {
+    "actual_fertilizer_usage": 92.53851990842692,
+    "predicted_fertilizer_usage": 125.66974706524783,
+    "model": "SVR"
+  },
+  "sample_81": {
+    "actual_fertilizer_usage": 89.09424079466251,
+    "predicted_fertilizer_usage": 124.39281281170561,
+    "model": "SVR"
+  },
+  "sample_82": {
+    "actual_fertilizer_usage": 127.8709880901036,
+    "predicted_fertilizer_usage": 127.56702838004254,
+    "model": "SVR"
+  },
+  "sample_83": {
+    "actual_fertilizer_usage": 108.0819451111833,
+    "predicted_fertilizer_usage": 123.43545162242427,
+    "model": "SVR"
+  },
+  "sample_84": {
+    "actual_fertilizer_usage": 185.7874166292933,
+    "predicted_fertilizer_usage": 126.3918964514532,
+    "model": "SVR"
+  },
+  "sample_85": {
+    "actual_fertilizer_usage": 134.34555973132368,
+    "predicted_fertilizer_usage": 128.82545021225448,
+    "model": "SVR"
+  },
+  "sample_86": {
+    "actual_fertilizer_usage": 98.21511003205694,
+    "predicted_fertilizer_usage": 125.69702053598921,
+    "model": "SVR"
+  },
+  "sample_87": {
+    "actual_fertilizer_usage": 183.4788858193433,
+    "predicted_fertilizer_usage": 126.550521167523,
+    "model": "SVR"
+  },
+  "sample_88": {
+    "actual_fertilizer_usage": 129.9587894841057,
+    "predicted_fertilizer_usage": 121.30509409583651,
+    "model": "SVR"
+  },
+  "sample_89": {
+    "actual_fertilizer_usage": 87.47214750948181,
+    "predicted_fertilizer_usage": 126.08778799964207,
+    "model": "SVR"
+  },
+  "sample_90": {
+    "actual_fertilizer_usage": 162.70904483875375,
+    "predicted_fertilizer_usage": 122.9505734900136,
+    "model": "SVR"
+  },
+  "sample_91": {
+    "actual_fertilizer_usage": 121.75759784343404,
+    "predicted_fertilizer_usage": 121.60357250397078,
+    "model": "SVR"
+  },
+  "sample_92": {
+    "actual_fertilizer_usage": 83.36220378606667,
+    "predicted_fertilizer_usage": 122.80647054682923,
+    "model": "SVR"
+  },
+  "sample_93": {
+    "actual_fertilizer_usage": 198.4233497105028,
+    "predicted_fertilizer_usage": 127.21056110294917,
+    "model": "SVR"
+  },
+  "sample_94": {
+    "actual_fertilizer_usage": 90.34594853642264,
+    "predicted_fertilizer_usage": 125.50930702435589,
+    "model": "SVR"
+  },
+  "sample_95": {
+    "actual_fertilizer_usage": 143.71975808146686,
+    "predicted_fertilizer_usage": 129.75816036119753,
+    "model": "SVR"
+  },
+  "sample_96": {
+    "actual_fertilizer_usage": 110.545819697527,
+    "predicted_fertilizer_usage": 126.04644377286733,
+    "model": "SVR"
+  },
+  "sample_97": {
+    "actual_fertilizer_usage": 75.28772241518749,
+    "predicted_fertilizer_usage": 124.01503507670107,
+    "model": "SVR"
+  },
+  "sample_98": {
+    "actual_fertilizer_usage": 67.37642970029091,
+    "predicted_fertilizer_usage": 126.20195062104058,
+    "model": "SVR"
+  },
+  "sample_99": {
+    "actual_fertilizer_usage": 54.023510964660375,
+    "predicted_fertilizer_usage": 124.44863655446994,
+    "model": "SVR"
+  },
+  "sample_100": {
+    "actual_fertilizer_usage": 86.80142964390808,
+    "predicted_fertilizer_usage": 125.49205118210367,
+    "model": "SVR"
+  },
+  "sample_101": {
+    "actual_fertilizer_usage": 188.18436225462816,
+    "predicted_fertilizer_usage": 126.6760131467649,
+    "model": "SVR"
+  },
+  "sample_102": {
+    "actual_fertilizer_usage": 193.8331498056675,
+    "predicted_fertilizer_usage": 124.27083132448571,
+    "model": "SVR"
+  },
+  "sample_103": {
+    "actual_fertilizer_usage": 83.84224190851623,
+    "predicted_fertilizer_usage": 131.02700347635258,
+    "model": "SVR"
+  },
+  "sample_104": {
+    "actual_fertilizer_usage": 67.1883483586093,
+    "predicted_fertilizer_usage": 132.12853497809667,
+    "model": "SVR"
+  },
+  "sample_105": {
+    "actual_fertilizer_usage": 148.3329136887229,
+    "predicted_fertilizer_usage": 122.60338933286646,
+    "model": "SVR"
+  },
+  "sample_106": {
+    "actual_fertilizer_usage": 185.3384339003948,
+    "predicted_fertilizer_usage": 126.053704962878,
+    "model": "SVR"
+  },
+  "sample_107": {
+    "actual_fertilizer_usage": 64.5454667859827,
+    "predicted_fertilizer_usage": 124.15384847186253,
+    "model": "SVR"
+  },
+  "sample_108": {
+    "actual_fertilizer_usage": 109.74874634292208,
+    "predicted_fertilizer_usage": 127.59327806907548,
+    "model": "SVR"
+  },
+  "sample_109": {
+    "actual_fertilizer_usage": 178.82944878902032,
+    "predicted_fertilizer_usage": 128.84047583418652,
+    "model": "SVR"
+  },
+  "sample_110": {
+    "actual_fertilizer_usage": 137.38599652401876,
+    "predicted_fertilizer_usage": 125.5424598366597,
+    "model": "SVR"
+  },
+  "sample_111": {
+    "actual_fertilizer_usage": 154.3674169663304,
+    "predicted_fertilizer_usage": 126.82688358377779,
+    "model": "SVR"
+  },
+  "sample_112": {
+    "actual_fertilizer_usage": 143.70680006155115,
+    "predicted_fertilizer_usage": 125.18025779596941,
+    "model": "SVR"
+  },
+  "sample_113": {
+    "actual_fertilizer_usage": 92.79412051831956,
+    "predicted_fertilizer_usage": 123.80473701058764,
+    "model": "SVR"
+  },
+  "sample_114": {
+    "actual_fertilizer_usage": 126.89525398683388,
+    "predicted_fertilizer_usage": 124.60014534864933,
+    "model": "SVR"
+  },
+  "sample_115": {
+    "actual_fertilizer_usage": 95.44522793873357,
+    "predicted_fertilizer_usage": 124.68143593645496,
+    "model": "SVR"
+  },
+  "sample_116": {
+    "actual_fertilizer_usage": 97.43424879026092,
+    "predicted_fertilizer_usage": 122.14380159345029,
+    "model": "SVR"
+  },
+  "sample_117": {
+    "actual_fertilizer_usage": 137.99130805882788,
+    "predicted_fertilizer_usage": 128.50985093310115,
+    "model": "SVR"
+  },
+  "sample_118": {
+    "actual_fertilizer_usage": 97.23084059358806,
+    "predicted_fertilizer_usage": 127.40328407624253,
+    "model": "SVR"
+  },
+  "sample_119": {
+    "actual_fertilizer_usage": 71.62588155356148,
+    "predicted_fertilizer_usage": 130.15277492305054,
+    "model": "SVR"
+  },
+  "sample_120": {
+    "actual_fertilizer_usage": 152.6189142347218,
+    "predicted_fertilizer_usage": 128.1421821662739,
+    "model": "SVR"
+  },
+  "sample_121": {
+    "actual_fertilizer_usage": 61.95875604462668,
+    "predicted_fertilizer_usage": 125.26171768732189,
+    "model": "SVR"
+  },
+  "sample_122": {
+    "actual_fertilizer_usage": 159.8400644661903,
+    "predicted_fertilizer_usage": 124.84352251314205,
+    "model": "SVR"
+  },
+  "sample_123": {
+    "actual_fertilizer_usage": 74.81203324299918,
+    "predicted_fertilizer_usage": 128.40245088516895,
+    "model": "SVR"
+  },
+  "sample_124": {
+    "actual_fertilizer_usage": 136.6628479939916,
+    "predicted_fertilizer_usage": 123.74462450700173,
+    "model": "SVR"
+  },
+  "sample_125": {
+    "actual_fertilizer_usage": 80.5046332109429,
+    "predicted_fertilizer_usage": 122.45301680174983,
+    "model": "SVR"
+  },
+  "sample_126": {
+    "actual_fertilizer_usage": 133.9575737472112,
+    "predicted_fertilizer_usage": 128.82128082678537,
+    "model": "SVR"
+  },
+  "sample_127": {
+    "actual_fertilizer_usage": 138.24007836765517,
+    "predicted_fertilizer_usage": 126.03996200434429,
+    "model": "SVR"
+  },
+  "sample_128": {
+    "actual_fertilizer_usage": 125.61092857081644,
+    "predicted_fertilizer_usage": 125.74479176573881,
+    "model": "SVR"
+  },
+  "sample_129": {
+    "actual_fertilizer_usage": 62.77071764540508,
+    "predicted_fertilizer_usage": 125.7430984204009,
+    "model": "SVR"
+  },
+  "sample_130": {
+    "actual_fertilizer_usage": 170.48394930956465,
+    "predicted_fertilizer_usage": 121.52496953886386,
+    "model": "SVR"
+  },
+  "sample_131": {
+    "actual_fertilizer_usage": 82.90189296034364,
+    "predicted_fertilizer_usage": 125.37028258833743,
+    "model": "SVR"
+  },
+  "sample_132": {
+    "actual_fertilizer_usage": 195.59519923855683,
+    "predicted_fertilizer_usage": 125.73851996346407,
+    "model": "SVR"
+  },
+  "sample_133": {
+    "actual_fertilizer_usage": 189.1240521096317,
+    "predicted_fertilizer_usage": 123.05007703314938,
+    "model": "SVR"
+  },
+  "sample_134": {
+    "actual_fertilizer_usage": 189.98897760140355,
+    "predicted_fertilizer_usage": 128.74534687482043,
+    "model": "SVR"
+  },
+  "sample_135": {
+    "actual_fertilizer_usage": 109.95121303031766,
+    "predicted_fertilizer_usage": 128.81154130286959,
+    "model": "SVR"
+  },
+  "sample_136": {
+    "actual_fertilizer_usage": 153.1361601927435,
+    "predicted_fertilizer_usage": 127.62040813859352,
+    "model": "SVR"
+  },
+  "sample_137": {
+    "actual_fertilizer_usage": 126.96855250845972,
+    "predicted_fertilizer_usage": 124.03385725488872,
+    "model": "SVR"
+  },
+  "sample_138": {
+    "actual_fertilizer_usage": 160.6337250087647,
+    "predicted_fertilizer_usage": 123.25701102634035,
+    "model": "SVR"
+  },
+  "sample_139": {
+    "actual_fertilizer_usage": 151.21530925627837,
+    "predicted_fertilizer_usage": 123.44377016712066,
+    "model": "SVR"
+  },
+  "sample_140": {
+    "actual_fertilizer_usage": 126.3408696871014,
+    "predicted_fertilizer_usage": 126.10780801621443,
+    "model": "SVR"
+  },
+  "sample_141": {
+    "actual_fertilizer_usage": 178.72965586230927,
+    "predicted_fertilizer_usage": 126.74138099754974,
+    "model": "SVR"
+  },
+  "sample_142": {
+    "actual_fertilizer_usage": 100.16792920777236,
+    "predicted_fertilizer_usage": 123.95615139426657,
+    "model": "SVR"
+  },
+  "sample_143": {
+    "actual_fertilizer_usage": 156.266629819775,
+    "predicted_fertilizer_usage": 124.16701999178855,
+    "model": "SVR"
+  },
+  "sample_144": {
+    "actual_fertilizer_usage": 123.32145763633378,
+    "predicted_fertilizer_usage": 127.46651710745807,
+    "model": "SVR"
+  },
+  "sample_145": {
+    "actual_fertilizer_usage": 148.0560576055633,
+    "predicted_fertilizer_usage": 123.92773412773141,
+    "model": "SVR"
+  },
+  "sample_146": {
+    "actual_fertilizer_usage": 81.99904938066902,
+    "predicted_fertilizer_usage": 125.25591928571022,
+    "model": "SVR"
+  },
+  "sample_147": {
+    "actual_fertilizer_usage": 163.86326353788792,
+    "predicted_fertilizer_usage": 126.69431942972649,
+    "model": "SVR"
+  },
+  "sample_148": {
+    "actual_fertilizer_usage": 72.6506806558766,
+    "predicted_fertilizer_usage": 123.44728617966011,
+    "model": "SVR"
+  },
+  "sample_149": {
+    "actual_fertilizer_usage": 70.98280936652947,
+    "predicted_fertilizer_usage": 127.56548534392152,
+    "model": "SVR"
+  },
+  "sample_150": {
+    "actual_fertilizer_usage": 184.85533095768463,
+    "predicted_fertilizer_usage": 127.35458811893581,
+    "model": "SVR"
+  },
+  "sample_151": {
+    "actual_fertilizer_usage": 153.25370991857812,
+    "predicted_fertilizer_usage": 123.13558964851451,
+    "model": "SVR"
+  },
+  "sample_152": {
+    "actual_fertilizer_usage": 154.20445015719667,
+    "predicted_fertilizer_usage": 127.15296463505045,
+    "model": "SVR"
+  },
+  "sample_153": {
+    "actual_fertilizer_usage": 72.08074640097868,
+    "predicted_fertilizer_usage": 128.79461569687132,
+    "model": "SVR"
+  },
+  "sample_154": {
+    "actual_fertilizer_usage": 133.1536054131301,
+    "predicted_fertilizer_usage": 126.52958167549673,
+    "model": "SVR"
+  },
+  "sample_155": {
+    "actual_fertilizer_usage": 100.93672057870154,
+    "predicted_fertilizer_usage": 126.0216581791687,
+    "model": "SVR"
+  },
+  "sample_156": {
+    "actual_fertilizer_usage": 164.89638779262273,
+    "predicted_fertilizer_usage": 127.90473528638888,
+    "model": "SVR"
+  },
+  "sample_157": {
+    "actual_fertilizer_usage": 93.15715494443177,
+    "predicted_fertilizer_usage": 124.62645858194102,
+    "model": "SVR"
+  },
+  "sample_158": {
+    "actual_fertilizer_usage": 79.36313101485527,
+    "predicted_fertilizer_usage": 126.86312056846536,
+    "model": "SVR"
+  },
+  "sample_159": {
+    "actual_fertilizer_usage": 110.76121976142352,
+    "predicted_fertilizer_usage": 123.28540118261743,
+    "model": "SVR"
+  },
+  "sample_160": {
+    "actual_fertilizer_usage": 169.08993056819628,
+    "predicted_fertilizer_usage": 123.98080704770308,
+    "model": "SVR"
+  },
+  "sample_161": {
+    "actual_fertilizer_usage": 192.4802887911603,
+    "predicted_fertilizer_usage": 126.70329553445742,
+    "model": "SVR"
+  },
+  "sample_162": {
+    "actual_fertilizer_usage": 165.86602552643964,
+    "predicted_fertilizer_usage": 128.56545779753492,
+    "model": "SVR"
+  },
+  "sample_163": {
+    "actual_fertilizer_usage": 104.12017826725751,
+    "predicted_fertilizer_usage": 124.65111177957962,
+    "model": "SVR"
+  },
+  "sample_164": {
+    "actual_fertilizer_usage": 126.16351024579018,
+    "predicted_fertilizer_usage": 125.5716900731259,
+    "model": "SVR"
+  },
+  "sample_165": {
+    "actual_fertilizer_usage": 70.42307201385259,
+    "predicted_fertilizer_usage": 128.71066355609742,
+    "model": "SVR"
+  },
+  "sample_166": {
+    "actual_fertilizer_usage": 183.9097310415527,
+    "predicted_fertilizer_usage": 125.77002868139186,
+    "model": "SVR"
+  },
+  "sample_167": {
+    "actual_fertilizer_usage": 140.3822080773886,
+    "predicted_fertilizer_usage": 123.27015167040148,
+    "model": "SVR"
+  },
+  "sample_168": {
+    "actual_fertilizer_usage": 95.4069949603555,
+    "predicted_fertilizer_usage": 128.38200018911343,
+    "model": "SVR"
+  },
+  "sample_169": {
+    "actual_fertilizer_usage": 180.59551886170507,
+    "predicted_fertilizer_usage": 126.15424671420502,
+    "model": "SVR"
+  },
+  "sample_170": {
+    "actual_fertilizer_usage": 156.67289734318328,
+    "predicted_fertilizer_usage": 127.25101464012917,
+    "model": "SVR"
+  },
+  "sample_171": {
+    "actual_fertilizer_usage": 130.10517342022558,
+    "predicted_fertilizer_usage": 123.54545184462665,
+    "model": "SVR"
+  },
+  "sample_172": {
+    "actual_fertilizer_usage": 104.46759744959552,
+    "predicted_fertilizer_usage": 124.69153579355178,
+    "model": "SVR"
+  },
+  "sample_173": {
+    "actual_fertilizer_usage": 195.96949710013843,
+    "predicted_fertilizer_usage": 123.73751680836448,
+    "model": "SVR"
+  },
+  "sample_174": {
+    "actual_fertilizer_usage": 137.0380544014738,
+    "predicted_fertilizer_usage": 127.5864147911097,
+    "model": "SVR"
+  },
+  "sample_175": {
+    "actual_fertilizer_usage": 87.94052548675873,
+    "predicted_fertilizer_usage": 124.07582364039305,
+    "model": "SVR"
+  },
+  "sample_176": {
+    "actual_fertilizer_usage": 117.30729812273796,
+    "predicted_fertilizer_usage": 123.47889430792138,
+    "model": "SVR"
+  },
+  "sample_177": {
+    "actual_fertilizer_usage": 183.75570065479465,
+    "predicted_fertilizer_usage": 126.36097632504043,
+    "model": "SVR"
+  },
+  "sample_178": {
+    "actual_fertilizer_usage": 168.2725521814658,
+    "predicted_fertilizer_usage": 129.07505382145425,
+    "model": "SVR"
+  },
+  "sample_179": {
+    "actual_fertilizer_usage": 194.24591722676288,
+    "predicted_fertilizer_usage": 126.2869970721277,
+    "model": "SVR"
+  },
+  "sample_180": {
+    "actual_fertilizer_usage": 69.12106949243804,
+    "predicted_fertilizer_usage": 127.74337392567605,
+    "model": "SVR"
+  },
+  "sample_181": {
+    "actual_fertilizer_usage": 126.42537348564473,
+    "predicted_fertilizer_usage": 124.69814423106972,
+    "model": "SVR"
+  },
+  "sample_182": {
+    "actual_fertilizer_usage": 158.4992311323428,
+    "predicted_fertilizer_usage": 125.63548046565539,
+    "model": "SVR"
+  },
+  "sample_183": {
+    "actual_fertilizer_usage": 79.37790618089647,
+    "predicted_fertilizer_usage": 125.00828147787088,
+    "model": "SVR"
+  },
+  "sample_184": {
+    "actual_fertilizer_usage": 192.13503225182205,
+    "predicted_fertilizer_usage": 129.5223582303318,
+    "model": "SVR"
+  },
+  "sample_185": {
+    "actual_fertilizer_usage": 179.133721699248,
+    "predicted_fertilizer_usage": 124.75527742097509,
+    "model": "SVR"
+  },
+  "sample_186": {
+    "actual_fertilizer_usage": 189.198798563846,
+    "predicted_fertilizer_usage": 123.29004795441396,
+    "model": "SVR"
+  },
+  "sample_187": {
+    "actual_fertilizer_usage": 89.89334344973517,
+    "predicted_fertilizer_usage": 124.12063276587124,
+    "model": "SVR"
+  },
+  "sample_188": {
+    "actual_fertilizer_usage": 75.259615568046,
+    "predicted_fertilizer_usage": 124.98093661482508,
+    "model": "SVR"
+  },
+  "sample_189": {
+    "actual_fertilizer_usage": 106.88710097637318,
+    "predicted_fertilizer_usage": 127.97729039904914,
+    "model": "SVR"
+  },
+  "sample_190": {
+    "actual_fertilizer_usage": 185.26459460837037,
+    "predicted_fertilizer_usage": 124.34784637524635,
+    "model": "SVR"
+  },
+  "sample_191": {
+    "actual_fertilizer_usage": 100.68136184336748,
+    "predicted_fertilizer_usage": 125.71408066998544,
+    "model": "SVR"
+  },
+  "sample_192": {
+    "actual_fertilizer_usage": 149.05049501552014,
+    "predicted_fertilizer_usage": 125.33590071087018,
+    "model": "SVR"
+  },
+  "sample_193": {
+    "actual_fertilizer_usage": 143.66925639260648,
+    "predicted_fertilizer_usage": 129.05080421772857,
+    "model": "SVR"
+  },
+  "sample_194": {
+    "actual_fertilizer_usage": 53.49338153291603,
+    "predicted_fertilizer_usage": 124.93283968021312,
+    "model": "SVR"
+  },
+  "sample_195": {
+    "actual_fertilizer_usage": 146.770955929652,
+    "predicted_fertilizer_usage": 123.4408507463051,
+    "model": "SVR"
+  },
+  "sample_196": {
+    "actual_fertilizer_usage": 119.7061575911174,
+    "predicted_fertilizer_usage": 125.1016753135569,
+    "model": "SVR"
+  },
+  "sample_197": {
+    "actual_fertilizer_usage": 137.05991608616355,
+    "predicted_fertilizer_usage": 127.56202451713794,
+    "model": "SVR"
+  },
+  "sample_198": {
+    "actual_fertilizer_usage": 133.50837263268656,
+    "predicted_fertilizer_usage": 124.99814420483182,
+    "model": "SVR"
+  },
+  "sample_199": {
+    "actual_fertilizer_usage": 123.37947873472778,
+    "predicted_fertilizer_usage": 121.65070784425228,
+    "model": "SVR"
+  },
+  "sample_200": {
+    "actual_fertilizer_usage": 147.47028618002685,
+    "predicted_fertilizer_usage": 124.02425173883213,
+    "model": "SVR"
+  },
+  "sample_201": {
+    "actual_fertilizer_usage": 165.2600118877042,
+    "predicted_fertilizer_usage": 126.25436551869832,
+    "model": "SVR"
+  },
+  "sample_202": {
+    "actual_fertilizer_usage": 94.89607315602036,
+    "predicted_fertilizer_usage": 126.12651708098214,
+    "model": "SVR"
+  },
+  "sample_203": {
+    "actual_fertilizer_usage": 165.17017328031994,
+    "predicted_fertilizer_usage": 124.62191744453852,
+    "model": "SVR"
+  },
+  "sample_204": {
+    "actual_fertilizer_usage": 151.98828590293806,
+    "predicted_fertilizer_usage": 126.71051800127351,
+    "model": "SVR"
+  },
+  "sample_205": {
+    "actual_fertilizer_usage": 92.09802794361752,
+    "predicted_fertilizer_usage": 126.37937324176296,
+    "model": "SVR"
+  },
+  "sample_206": {
+    "actual_fertilizer_usage": 98.43863613543245,
+    "predicted_fertilizer_usage": 129.1061213090534,
+    "model": "SVR"
+  },
+  "sample_207": {
+    "actual_fertilizer_usage": 188.4896958564439,
+    "predicted_fertilizer_usage": 128.62024650986282,
+    "model": "SVR"
+  },
+  "sample_208": {
+    "actual_fertilizer_usage": 99.06898365313128,
+    "predicted_fertilizer_usage": 126.64586573700545,
+    "model": "SVR"
+  },
+  "sample_209": {
+    "actual_fertilizer_usage": 162.69555002293913,
+    "predicted_fertilizer_usage": 125.90326203305422,
+    "model": "SVR"
+  },
+  "sample_210": {
+    "actual_fertilizer_usage": 169.53659841875515,
+    "predicted_fertilizer_usage": 125.86844454083823,
+    "model": "SVR"
+  },
+  "sample_211": {
+    "actual_fertilizer_usage": 50.954417880407,
+    "predicted_fertilizer_usage": 121.67231263404807,
+    "model": "SVR"
+  },
+  "sample_212": {
+    "actual_fertilizer_usage": 60.04976133364728,
+    "predicted_fertilizer_usage": 122.97423743684588,
+    "model": "SVR"
+  },
+  "sample_213": {
+    "actual_fertilizer_usage": 152.1965332537667,
+    "predicted_fertilizer_usage": 124.34823292956278,
+    "model": "SVR"
+  },
+  "sample_214": {
+    "actual_fertilizer_usage": 95.32043388213488,
+    "predicted_fertilizer_usage": 124.43149788340905,
+    "model": "SVR"
+  },
+  "sample_215": {
+    "actual_fertilizer_usage": 63.70842566808378,
+    "predicted_fertilizer_usage": 126.16820561764075,
+    "model": "SVR"
+  },
+  "sample_216": {
+    "actual_fertilizer_usage": 52.91151251891797,
+    "predicted_fertilizer_usage": 125.5970329506351,
+    "model": "SVR"
+  },
+  "sample_217": {
+    "actual_fertilizer_usage": 112.80966771998814,
+    "predicted_fertilizer_usage": 123.68197801319039,
+    "model": "SVR"
+  },
+  "sample_218": {
+    "actual_fertilizer_usage": 93.76314280269176,
+    "predicted_fertilizer_usage": 129.70697242443202,
+    "model": "SVR"
+  },
+  "sample_219": {
+    "actual_fertilizer_usage": 186.88821455381276,
+    "predicted_fertilizer_usage": 127.62284958332924,
+    "model": "SVR"
+  },
+  "sample_220": {
+    "actual_fertilizer_usage": 138.30996178062065,
+    "predicted_fertilizer_usage": 124.52876346724695,
+    "model": "SVR"
+  },
+  "sample_221": {
+    "actual_fertilizer_usage": 51.30104384258071,
+    "predicted_fertilizer_usage": 128.9181777332506,
+    "model": "SVR"
+  },
+  "sample_222": {
+    "actual_fertilizer_usage": 158.60746395196685,
+    "predicted_fertilizer_usage": 125.37441033148149,
+    "model": "SVR"
+  },
+  "sample_223": {
+    "actual_fertilizer_usage": 122.58442238147552,
+    "predicted_fertilizer_usage": 125.48548836272961,
+    "model": "SVR"
+  },
+  "sample_224": {
+    "actual_fertilizer_usage": 124.1169805911808,
+    "predicted_fertilizer_usage": 126.11260918252007,
+    "model": "SVR"
+  },
+  "sample_225": {
+    "actual_fertilizer_usage": 89.35547461258068,
+    "predicted_fertilizer_usage": 124.2947862912427,
+    "model": "SVR"
+  },
+  "sample_226": {
+    "actual_fertilizer_usage": 150.64694806976306,
+    "predicted_fertilizer_usage": 122.10742518368156,
+    "model": "SVR"
+  },
+  "sample_227": {
+    "actual_fertilizer_usage": 66.37212078439187,
+    "predicted_fertilizer_usage": 129.37435988187323,
+    "model": "SVR"
+  },
+  "sample_228": {
+    "actual_fertilizer_usage": 170.19914880503742,
+    "predicted_fertilizer_usage": 123.02694688139103,
+    "model": "SVR"
+  },
+  "sample_229": {
+    "actual_fertilizer_usage": 59.7206261876251,
+    "predicted_fertilizer_usage": 131.21790461383404,
+    "model": "SVR"
+  },
+  "sample_230": {
+    "actual_fertilizer_usage": 107.05543847780145,
+    "predicted_fertilizer_usage": 125.512299611695,
+    "model": "SVR"
+  },
+  "sample_231": {
+    "actual_fertilizer_usage": 196.67522663831517,
+    "predicted_fertilizer_usage": 125.02261934360412,
+    "model": "SVR"
+  },
+  "sample_232": {
+    "actual_fertilizer_usage": 151.3622231215832,
+    "predicted_fertilizer_usage": 127.52200814244938,
+    "model": "SVR"
+  },
+  "sample_233": {
+    "actual_fertilizer_usage": 188.55757541290689,
+    "predicted_fertilizer_usage": 129.05954542789485,
+    "model": "SVR"
+  },
+  "sample_234": {
+    "actual_fertilizer_usage": 156.43312607480055,
+    "predicted_fertilizer_usage": 126.26924518222086,
+    "model": "SVR"
+  },
+  "sample_235": {
+    "actual_fertilizer_usage": 111.55123078154232,
+    "predicted_fertilizer_usage": 129.251816369216,
+    "model": "SVR"
+  },
+  "sample_236": {
+    "actual_fertilizer_usage": 78.10462445279582,
+    "predicted_fertilizer_usage": 126.48166394472754,
+    "model": "SVR"
+  },
+  "sample_237": {
+    "actual_fertilizer_usage": 74.89969577858119,
+    "predicted_fertilizer_usage": 126.95595863051946,
+    "model": "SVR"
+  },
+  "sample_238": {
+    "actual_fertilizer_usage": 181.7079578905352,
+    "predicted_fertilizer_usage": 128.03747549368813,
+    "model": "SVR"
+  },
+  "sample_239": {
+    "actual_fertilizer_usage": 143.78770997752196,
+    "predicted_fertilizer_usage": 130.0083195453103,
+    "model": "SVR"
+  },
+  "sample_240": {
+    "actual_fertilizer_usage": 77.71366892549729,
+    "predicted_fertilizer_usage": 123.19415898628635,
+    "model": "SVR"
+  },
+  "sample_241": {
+    "actual_fertilizer_usage": 50.59066760979931,
+    "predicted_fertilizer_usage": 126.36127286735069,
+    "model": "SVR"
+  },
+  "sample_242": {
+    "actual_fertilizer_usage": 151.11576396874543,
+    "predicted_fertilizer_usage": 126.78302305479585,
+    "model": "SVR"
+  },
+  "sample_243": {
+    "actual_fertilizer_usage": 51.708005261829,
+    "predicted_fertilizer_usage": 126.12618050778994,
+    "model": "SVR"
+  },
+  "sample_244": {
+    "actual_fertilizer_usage": 178.80655691289454,
+    "predicted_fertilizer_usage": 127.35271135262057,
+    "model": "SVR"
+  },
+  "sample_245": {
+    "actual_fertilizer_usage": 136.87559990063562,
+    "predicted_fertilizer_usage": 132.4892781301949,
+    "model": "SVR"
+  },
+  "sample_246": {
+    "actual_fertilizer_usage": 89.82692143137432,
+    "predicted_fertilizer_usage": 123.07882031410382,
+    "model": "SVR"
+  },
+  "sample_247": {
+    "actual_fertilizer_usage": 126.18548013083372,
+    "predicted_fertilizer_usage": 126.48587439559282,
+    "model": "SVR"
+  },
+  "sample_248": {
+    "actual_fertilizer_usage": 179.59627225967,
+    "predicted_fertilizer_usage": 120.84860235100017,
+    "model": "SVR"
+  },
+  "sample_249": {
+    "actual_fertilizer_usage": 165.63728297599863,
+    "predicted_fertilizer_usage": 124.46995583617326,
+    "model": "SVR"
+  },
+  "sample_250": {
+    "actual_fertilizer_usage": 144.7176546223448,
+    "predicted_fertilizer_usage": 128.99495157709111,
+    "model": "SVR"
+  },
+  "sample_251": {
+    "actual_fertilizer_usage": 79.1857549214844,
+    "predicted_fertilizer_usage": 126.96477548755846,
+    "model": "SVR"
+  },
+  "sample_252": {
+    "actual_fertilizer_usage": 169.96024929949516,
+    "predicted_fertilizer_usage": 123.80246849744223,
+    "model": "SVR"
+  },
+  "sample_253": {
+    "actual_fertilizer_usage": 139.16901748610525,
+    "predicted_fertilizer_usage": 125.92011926003887,
+    "model": "SVR"
+  },
+  "sample_254": {
+    "actual_fertilizer_usage": 147.27590151496395,
+    "predicted_fertilizer_usage": 122.81665211916619,
+    "model": "SVR"
+  },
+  "sample_255": {
+    "actual_fertilizer_usage": 175.19968712731446,
+    "predicted_fertilizer_usage": 128.85027189125287,
+    "model": "SVR"
+  },
+  "sample_256": {
+    "actual_fertilizer_usage": 146.35756501438993,
+    "predicted_fertilizer_usage": 127.98524379810131,
+    "model": "SVR"
+  },
+  "sample_257": {
+    "actual_fertilizer_usage": 93.7207325793955,
+    "predicted_fertilizer_usage": 125.32755340987961,
+    "model": "SVR"
+  },
+  "sample_258": {
+    "actual_fertilizer_usage": 135.43701561765482,
+    "predicted_fertilizer_usage": 126.24099987447744,
+    "model": "SVR"
+  },
+  "sample_259": {
+    "actual_fertilizer_usage": 96.17313824721587,
+    "predicted_fertilizer_usage": 125.68358349838371,
+    "model": "SVR"
+  },
+  "sample_260": {
+    "actual_fertilizer_usage": 108.40822058204476,
+    "predicted_fertilizer_usage": 125.74661844982919,
+    "model": "SVR"
+  },
+  "sample_261": {
+    "actual_fertilizer_usage": 60.27905269154682,
+    "predicted_fertilizer_usage": 126.19462484420006,
+    "model": "SVR"
+  },
+  "sample_262": {
+    "actual_fertilizer_usage": 60.56229027196673,
+    "predicted_fertilizer_usage": 128.58853989966056,
+    "model": "SVR"
+  },
+  "sample_263": {
+    "actual_fertilizer_usage": 91.27591632380502,
+    "predicted_fertilizer_usage": 123.48107364495384,
+    "model": "SVR"
+  },
+  "sample_264": {
+    "actual_fertilizer_usage": 156.58038863375015,
+    "predicted_fertilizer_usage": 120.69001706184343,
+    "model": "SVR"
+  },
+  "sample_265": {
+    "actual_fertilizer_usage": 81.77991296914234,
+    "predicted_fertilizer_usage": 126.42773655118232,
+    "model": "SVR"
+  },
+  "sample_266": {
+    "actual_fertilizer_usage": 71.14635494827195,
+    "predicted_fertilizer_usage": 128.37972712260438,
+    "model": "SVR"
+  },
+  "sample_267": {
+    "actual_fertilizer_usage": 161.97563041305943,
+    "predicted_fertilizer_usage": 125.75965655565483,
+    "model": "SVR"
+  },
+  "sample_268": {
+    "actual_fertilizer_usage": 55.191308811407545,
+    "predicted_fertilizer_usage": 123.65831669008944,
+    "model": "SVR"
+  },
+  "sample_269": {
+    "actual_fertilizer_usage": 199.34446417920003,
+    "predicted_fertilizer_usage": 124.5071686161466,
+    "model": "SVR"
+  },
+  "sample_270": {
+    "actual_fertilizer_usage": 152.9955973904517,
+    "predicted_fertilizer_usage": 126.98402475905328,
+    "model": "SVR"
+  },
+  "sample_271": {
+    "actual_fertilizer_usage": 134.99564651810348,
+    "predicted_fertilizer_usage": 127.2456661428354,
+    "model": "SVR"
+  },
+  "sample_272": {
+    "actual_fertilizer_usage": 75.54763806100813,
+    "predicted_fertilizer_usage": 123.49071690671649,
+    "model": "SVR"
+  },
+  "sample_273": {
+    "actual_fertilizer_usage": 71.62654108913281,
+    "predicted_fertilizer_usage": 126.6306282151026,
+    "model": "SVR"
+  },
+  "sample_274": {
+    "actual_fertilizer_usage": 179.69058134877503,
+    "predicted_fertilizer_usage": 125.55971771409736,
+    "model": "SVR"
+  },
+  "sample_275": {
+    "actual_fertilizer_usage": 87.43087634094319,
+    "predicted_fertilizer_usage": 127.58190527785564,
+    "model": "SVR"
+  },
+  "sample_276": {
+    "actual_fertilizer_usage": 132.18604929157254,
+    "predicted_fertilizer_usage": 124.04516252659057,
+    "model": "SVR"
+  },
+  "sample_277": {
+    "actual_fertilizer_usage": 87.8917147529627,
+    "predicted_fertilizer_usage": 123.63816126375848,
+    "model": "SVR"
+  },
+  "sample_278": {
+    "actual_fertilizer_usage": 103.64972568576056,
+    "predicted_fertilizer_usage": 128.31709919643112,
+    "model": "SVR"
+  },
+  "sample_279": {
+    "actual_fertilizer_usage": 170.64946473485531,
+    "predicted_fertilizer_usage": 128.8954661556892,
+    "model": "SVR"
+  },
+  "sample_280": {
+    "actual_fertilizer_usage": 139.14192755622366,
+    "predicted_fertilizer_usage": 126.5927005430081,
+    "model": "SVR"
+  },
+  "sample_281": {
+    "actual_fertilizer_usage": 88.94495060282044,
+    "predicted_fertilizer_usage": 125.50480300046578,
+    "model": "SVR"
+  },
+  "sample_282": {
+    "actual_fertilizer_usage": 61.97061959420441,
+    "predicted_fertilizer_usage": 123.90681282522043,
+    "model": "SVR"
+  },
+  "sample_283": {
+    "actual_fertilizer_usage": 161.0074708460191,
+    "predicted_fertilizer_usage": 128.70745601651672,
+    "model": "SVR"
+  },
+  "sample_284": {
+    "actual_fertilizer_usage": 161.94945171388022,
+    "predicted_fertilizer_usage": 126.81583785267817,
+    "model": "SVR"
+  },
+  "sample_285": {
+    "actual_fertilizer_usage": 52.61145259552561,
+    "predicted_fertilizer_usage": 123.20201167414605,
+    "model": "SVR"
+  },
+  "sample_286": {
+    "actual_fertilizer_usage": 198.3465759008838,
+    "predicted_fertilizer_usage": 125.49786125185521,
+    "model": "SVR"
+  },
+  "sample_287": {
+    "actual_fertilizer_usage": 156.5596174595184,
+    "predicted_fertilizer_usage": 125.7840515084421,
+    "model": "SVR"
+  },
+  "sample_288": {
+    "actual_fertilizer_usage": 191.838880151938,
+    "predicted_fertilizer_usage": 125.84438719637396,
+    "model": "SVR"
+  },
+  "sample_289": {
+    "actual_fertilizer_usage": 133.98925020705144,
+    "predicted_fertilizer_usage": 123.49615336694485,
+    "model": "SVR"
+  },
+  "sample_290": {
+    "actual_fertilizer_usage": 100.11407641958608,
+    "predicted_fertilizer_usage": 124.74410327855483,
+    "model": "SVR"
+  },
+  "sample_291": {
+    "actual_fertilizer_usage": 104.97742665561066,
+    "predicted_fertilizer_usage": 127.80196524500428,
+    "model": "SVR"
+  },
+  "sample_292": {
+    "actual_fertilizer_usage": 149.6601923340302,
+    "predicted_fertilizer_usage": 124.40891077940444,
+    "model": "SVR"
+  },
+  "sample_293": {
+    "actual_fertilizer_usage": 62.91307477345761,
+    "predicted_fertilizer_usage": 122.94157438624833,
+    "model": "SVR"
+  },
+  "sample_294": {
+    "actual_fertilizer_usage": 177.33795580329695,
+    "predicted_fertilizer_usage": 126.73198756167693,
+    "model": "SVR"
+  },
+  "sample_295": {
+    "actual_fertilizer_usage": 190.9958625616827,
+    "predicted_fertilizer_usage": 126.64387443698156,
+    "model": "SVR"
+  },
+  "sample_296": {
+    "actual_fertilizer_usage": 89.48404263562622,
+    "predicted_fertilizer_usage": 128.94555659388908,
+    "model": "SVR"
+  },
+  "sample_297": {
+    "actual_fertilizer_usage": 196.67365090159973,
+    "predicted_fertilizer_usage": 124.13391149068634,
+    "model": "SVR"
+  },
+  "sample_298": {
+    "actual_fertilizer_usage": 184.9570551423476,
+    "predicted_fertilizer_usage": 127.13492506031709,
+    "model": "SVR"
+  },
+  "sample_299": {
+    "actual_fertilizer_usage": 53.72585695826199,
+    "predicted_fertilizer_usage": 127.77452720493477,
+    "model": "SVR"
+  }
+}

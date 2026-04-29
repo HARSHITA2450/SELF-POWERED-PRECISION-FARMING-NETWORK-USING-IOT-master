@@ -1,0 +1,502 @@
+{
+  "sample_0": {
+    "actual_yield": 5867.22,
+    "predicted_yield": 4051.0466666666653,
+    "model": "Random Forest"
+  },
+  "sample_1": {
+    "actual_yield": 5252.74,
+    "predicted_yield": 3733.666366666664,
+    "model": "Random Forest"
+  },
+  "sample_2": {
+    "actual_yield": 5192.59,
+    "predicted_yield": 4150.639100000004,
+    "model": "Random Forest"
+  },
+  "sample_3": {
+    "actual_yield": 2980.51,
+    "predicted_yield": 3992.467333333335,
+    "model": "Random Forest"
+  },
+  "sample_4": {
+    "actual_yield": 5235.26,
+    "predicted_yield": 3719.16693333334,
+    "model": "Random Forest"
+  },
+  "sample_5": {
+    "actual_yield": 5114.2,
+    "predicted_yield": 4333.84133333333,
+    "model": "Random Forest"
+  },
+  "sample_6": {
+    "actual_yield": 2994.61,
+    "predicted_yield": 3845.8505000000036,
+    "model": "Random Forest"
+  },
+  "sample_7": {
+    "actual_yield": 3362.37,
+    "predicted_yield": 3926.9454333333347,
+    "model": "Random Forest"
+  },
+  "sample_8": {
+    "actual_yield": 2775.61,
+    "predicted_yield": 3739.9944999999993,
+    "model": "Random Forest"
+  },
+  "sample_9": {
+    "actual_yield": 3498.61,
+    "predicted_yield": 3876.898700000005,
+    "model": "Random Forest"
+  },
+  "sample_10": {
+    "actual_yield": 4893.41,
+    "predicted_yield": 4113.425866666663,
+    "model": "Random Forest"
+  },
+  "sample_11": {
+    "actual_yield": 3912.98,
+    "predicted_yield": 3360.697,
+    "model": "Random Forest"
+  },
+  "sample_12": {
+    "actual_yield": 3366.52,
+    "predicted_yield": 4138.519866666668,
+    "model": "Random Forest"
+  },
+  "sample_13": {
+    "actual_yield": 3098.22,
+    "predicted_yield": 4220.994999999996,
+    "model": "Random Forest"
+  },
+  "sample_14": {
+    "actual_yield": 2143.45,
+    "predicted_yield": 3627.3829333333324,
+    "model": "Random Forest"
+  },
+  "sample_15": {
+    "actual_yield": 5236.58,
+    "predicted_yield": 3941.108033333334,
+    "model": "Random Forest"
+  },
+  "sample_16": {
+    "actual_yield": 4251.4,
+    "predicted_yield": 3755.6146333333354,
+    "model": "Random Forest"
+  },
+  "sample_17": {
+    "actual_yield": 5632.1,
+    "predicted_yield": 3619.620633333334,
+    "model": "Random Forest"
+  },
+  "sample_18": {
+    "actual_yield": 2150.48,
+    "predicted_yield": 4108.707133333333,
+    "model": "Random Forest"
+  },
+  "sample_19": {
+    "actual_yield": 3124.54,
+    "predicted_yield": 3918.9801999999995,
+    "model": "Random Forest"
+  },
+  "sample_20": {
+    "actual_yield": 2531.89,
+    "predicted_yield": 3946.911066666665,
+    "model": "Random Forest"
+  },
+  "sample_21": {
+    "actual_yield": 4503.82,
+    "predicted_yield": 4114.154366666666,
+    "model": "Random Forest"
+  },
+  "sample_22": {
+    "actual_yield": 5033.77,
+    "predicted_yield": 3996.262399999999,
+    "model": "Random Forest"
+  },
+  "sample_23": {
+    "actual_yield": 3457.1,
+    "predicted_yield": 3906.0985666666684,
+    "model": "Random Forest"
+  },
+  "sample_24": {
+    "actual_yield": 5205.04,
+    "predicted_yield": 3482.418500000001,
+    "model": "Random Forest"
+  },
+  "sample_25": {
+    "actual_yield": 5737.73,
+    "predicted_yield": 4255.997199999997,
+    "model": "Random Forest"
+  },
+  "sample_26": {
+    "actual_yield": 2604.41,
+    "predicted_yield": 3836.6698666666675,
+    "model": "Random Forest"
+  },
+  "sample_27": {
+    "actual_yield": 3740.95,
+    "predicted_yield": 4408.326533333336,
+    "model": "Random Forest"
+  },
+  "sample_28": {
+    "actual_yield": 4989.35,
+    "predicted_yield": 4334.370466666664,
+    "model": "Random Forest"
+  },
+  "sample_29": {
+    "actual_yield": 5970.39,
+    "predicted_yield": 4021.396266666664,
+    "model": "Random Forest"
+  },
+  "sample_30": {
+    "actual_yield": 2229.65,
+    "predicted_yield": 3971.1370666666653,
+    "model": "Random Forest"
+  },
+  "sample_31": {
+    "actual_yield": 5164.88,
+    "predicted_yield": 3819.9823333333316,
+    "model": "Random Forest"
+  },
+  "sample_32": {
+    "actual_yield": 4349.87,
+    "predicted_yield": 3986.388733333328,
+    "model": "Random Forest"
+  },
+  "sample_33": {
+    "actual_yield": 2942.57,
+    "predicted_yield": 3978.104999999999,
+    "model": "Random Forest"
+  },
+  "sample_34": {
+    "actual_yield": 2931.16,
+    "predicted_yield": 4331.571333333325,
+    "model": "Random Forest"
+  },
+  "sample_35": {
+    "actual_yield": 4708.25,
+    "predicted_yield": 3881.9445666666657,
+    "model": "Random Forest"
+  },
+  "sample_36": {
+    "actual_yield": 2681.91,
+    "predicted_yield": 3898.1962999999987,
+    "model": "Random Forest"
+  },
+  "sample_37": {
+    "actual_yield": 5457.0,
+    "predicted_yield": 4033.485766666669,
+    "model": "Random Forest"
+  },
+  "sample_38": {
+    "actual_yield": 4675.75,
+    "predicted_yield": 4500.44413333333,
+    "model": "Random Forest"
+  },
+  "sample_39": {
+    "actual_yield": 2721.66,
+    "predicted_yield": 4084.7705666666643,
+    "model": "Random Forest"
+  },
+  "sample_40": {
+    "actual_yield": 2524.63,
+    "predicted_yield": 3782.6575666666654,
+    "model": "Random Forest"
+  },
+  "sample_41": {
+    "actual_yield": 5052.49,
+    "predicted_yield": 4045.4959333333313,
+    "model": "Random Forest"
+  },
+  "sample_42": {
+    "actual_yield": 3009.05,
+    "predicted_yield": 3819.1955666666663,
+    "model": "Random Forest"
+  },
+  "sample_43": {
+    "actual_yield": 4537.59,
+    "predicted_yield": 4491.789066666665,
+    "model": "Random Forest"
+  },
+  "sample_44": {
+    "actual_yield": 3105.07,
+    "predicted_yield": 4077.256033333335,
+    "model": "Random Forest"
+  },
+  "sample_45": {
+    "actual_yield": 5538.52,
+    "predicted_yield": 4181.916799999999,
+    "model": "Random Forest"
+  },
+  "sample_46": {
+    "actual_yield": 4408.07,
+    "predicted_yield": 3938.5088666666634,
+    "model": "Random Forest"
+  },
+  "sample_47": {
+    "actual_yield": 3942.56,
+    "predicted_yield": 3913.135299999997,
+    "model": "Random Forest"
+  },
+  "sample_48": {
+    "actual_yield": 3684.03,
+    "predicted_yield": 3929.8837333333313,
+    "model": "Random Forest"
+  },
+  "sample_49": {
+    "actual_yield": 3892.74,
+    "predicted_yield": 4020.5653666666685,
+    "model": "Random Forest"
+  },
+  "sample_50": {
+    "actual_yield": 4894.93,
+    "predicted_yield": 4158.014133333335,
+    "model": "Random Forest"
+  },
+  "sample_51": {
+    "actual_yield": 5445.97,
+    "predicted_yield": 3834.7135000000007,
+    "model": "Random Forest"
+  },
+  "sample_52": {
+    "actual_yield": 2665.35,
+    "predicted_yield": 4005.3525666666674,
+    "model": "Random Forest"
+  },
+  "sample_53": {
+    "actual_yield": 4131.77,
+    "predicted_yield": 4252.286966666665,
+    "model": "Random Forest"
+  },
+  "sample_54": {
+    "actual_yield": 2463.6,
+    "predicted_yield": 4333.313166666666,
+    "model": "Random Forest"
+  },
+  "sample_55": {
+    "actual_yield": 2396.09,
+    "predicted_yield": 3992.0748000000035,
+    "model": "Random Forest"
+  },
+  "sample_56": {
+    "actual_yield": 4375.72,
+    "predicted_yield": 3798.5891000000015,
+    "model": "Random Forest"
+  },
+  "sample_57": {
+    "actual_yield": 5723.26,
+    "predicted_yield": 3325.8628000000044,
+    "model": "Random Forest"
+  },
+  "sample_58": {
+    "actual_yield": 3523.48,
+    "predicted_yield": 3751.009933333331,
+    "model": "Random Forest"
+  },
+  "sample_59": {
+    "actual_yield": 2555.17,
+    "predicted_yield": 3547.8202999999994,
+    "model": "Random Forest"
+  },
+  "sample_60": {
+    "actual_yield": 5306.25,
+    "predicted_yield": 4178.662033333331,
+    "model": "Random Forest"
+  },
+  "sample_61": {
+    "actual_yield": 3159.13,
+    "predicted_yield": 3919.824666666668,
+    "model": "Random Forest"
+  },
+  "sample_62": {
+    "actual_yield": 4676.14,
+    "predicted_yield": 3799.056266666667,
+    "model": "Random Forest"
+  },
+  "sample_63": {
+    "actual_yield": 2594.9,
+    "predicted_yield": 4424.470833333338,
+    "model": "Random Forest"
+  },
+  "sample_64": {
+    "actual_yield": 2443.43,
+    "predicted_yield": 3968.804500000001,
+    "model": "Random Forest"
+  },
+  "sample_65": {
+    "actual_yield": 5633.65,
+    "predicted_yield": 4096.4938666666685,
+    "model": "Random Forest"
+  },
+  "sample_66": {
+    "actual_yield": 4545.73,
+    "predicted_yield": 4252.177466666668,
+    "model": "Random Forest"
+  },
+  "sample_67": {
+    "actual_yield": 5859.3,
+    "predicted_yield": 3913.0301999999965,
+    "model": "Random Forest"
+  },
+  "sample_68": {
+    "actual_yield": 5425.23,
+    "predicted_yield": 4197.118866666668,
+    "model": "Random Forest"
+  },
+  "sample_69": {
+    "actual_yield": 4789.88,
+    "predicted_yield": 4196.846700000003,
+    "model": "Random Forest"
+  },
+  "sample_70": {
+    "actual_yield": 3219.65,
+    "predicted_yield": 3920.523700000005,
+    "model": "Random Forest"
+  },
+  "sample_71": {
+    "actual_yield": 5924.44,
+    "predicted_yield": 3702.231000000004,
+    "model": "Random Forest"
+  },
+  "sample_72": {
+    "actual_yield": 3238.07,
+    "predicted_yield": 4283.388766666666,
+    "model": "Random Forest"
+  },
+  "sample_73": {
+    "actual_yield": 4851.59,
+    "predicted_yield": 4153.405199999997,
+    "model": "Random Forest"
+  },
+  "sample_74": {
+    "actual_yield": 2212.28,
+    "predicted_yield": 3948.493733333333,
+    "model": "Random Forest"
+  },
+  "sample_75": {
+    "actual_yield": 4121.77,
+    "predicted_yield": 4566.349300000004,
+    "model": "Random Forest"
+  },
+  "sample_76": {
+    "actual_yield": 5247.57,
+    "predicted_yield": 4094.0714666666604,
+    "model": "Random Forest"
+  },
+  "sample_77": {
+    "actual_yield": 5696.62,
+    "predicted_yield": 3991.0336333333357,
+    "model": "Random Forest"
+  },
+  "sample_78": {
+    "actual_yield": 3175.45,
+    "predicted_yield": 4371.285533333336,
+    "model": "Random Forest"
+  },
+  "sample_79": {
+    "actual_yield": 4529.33,
+    "predicted_yield": 4605.976666666665,
+    "model": "Random Forest"
+  },
+  "sample_80": {
+    "actual_yield": 2275.71,
+    "predicted_yield": 3764.1138333333315,
+    "model": "Random Forest"
+  },
+  "sample_81": {
+    "actual_yield": 2764.41,
+    "predicted_yield": 4179.774666666666,
+    "model": "Random Forest"
+  },
+  "sample_82": {
+    "actual_yield": 3516.38,
+    "predicted_yield": 3566.040933333334,
+    "model": "Random Forest"
+  },
+  "sample_83": {
+    "actual_yield": 3758.96,
+    "predicted_yield": 3280.8190666666687,
+    "model": "Random Forest"
+  },
+  "sample_84": {
+    "actual_yield": 4366.32,
+    "predicted_yield": 4166.0977333333385,
+    "model": "Random Forest"
+  },
+  "sample_85": {
+    "actual_yield": 2684.8,
+    "predicted_yield": 3857.9840666666682,
+    "model": "Random Forest"
+  },
+  "sample_86": {
+    "actual_yield": 2080.21,
+    "predicted_yield": 3872.4432333333357,
+    "model": "Random Forest"
+  },
+  "sample_87": {
+    "actual_yield": 4398.3,
+    "predicted_yield": 4363.543799999995,
+    "model": "Random Forest"
+  },
+  "sample_88": {
+    "actual_yield": 4884.05,
+    "predicted_yield": 3936.4176999999977,
+    "model": "Random Forest"
+  },
+  "sample_89": {
+    "actual_yield": 3640.61,
+    "predicted_yield": 3797.700833333329,
+    "model": "Random Forest"
+  },
+  "sample_90": {
+    "actual_yield": 3687.52,
+    "predicted_yield": 4145.418233333332,
+    "model": "Random Forest"
+  },
+  "sample_91": {
+    "actual_yield": 4913.31,
+    "predicted_yield": 3502.9406999999974,
+    "model": "Random Forest"
+  },
+  "sample_92": {
+    "actual_yield": 2361.0,
+    "predicted_yield": 4083.7648666666632,
+    "model": "Random Forest"
+  },
+  "sample_93": {
+    "actual_yield": 2130.86,
+    "predicted_yield": 4053.628399999996,
+    "model": "Random Forest"
+  },
+  "sample_94": {
+    "actual_yield": 4838.69,
+    "predicted_yield": 4242.642733333335,
+    "model": "Random Forest"
+  },
+  "sample_95": {
+    "actual_yield": 5025.21,
+    "predicted_yield": 3517.024933333332,
+    "model": "Random Forest"
+  },
+  "sample_96": {
+    "actual_yield": 2858.28,
+    "predicted_yield": 4733.956733333332,
+    "model": "Random Forest"
+  },
+  "sample_97": {
+    "actual_yield": 5878.35,
+    "predicted_yield": 3992.8129000000017,
+    "model": "Random Forest"
+  },
+  "sample_98": {
+    "actual_yield": 3293.47,
+    "predicted_yield": 4307.575066666666,
+    "model": "Random Forest"
+  },
+  "sample_99": {
+    "actual_yield": 5755.72,
+    "predicted_yield": 4466.506633333333,
+    "model": "Random Forest"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "models": {
+    "crop_prediction": {
+      "best_model": "Naive Bayes",
+      "accuracy": 0.9954545454545455
+    },
+    "fertilizer_recommendation": {
+      "best_model": "SVR",
+      "r2_score": -0.009430102799673268
+    },
+    "irrigation_recommendation": {
+      "best_model": "AdaBoost",
+      "r2_score": 0.16541256369995616
+    },
+    "yield_prediction": {
+      "best_model": "Random Forest",
+      "r2_score": -0.05005333094982278
+    },
+    "health_prediction": {
+      "best_model": "Naive Bayes",
+      "accuracy": 0.52
+    }
+  },
+  "version": "1.0.0",
+  "created_date": "2025-10-01"
+}

@@ -1,0 +1,4 @@
+Development Stage: 155.04 mm/day
+Initial Stage: 123.44 mm/day
+Last stage: 441.43 mm/day
+Mid stage: 446.5 mm/day
